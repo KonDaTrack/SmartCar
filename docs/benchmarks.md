@@ -1,5 +1,10 @@
 # SLAM benchmark: GLIM vs KISS-SLAM vs Kinematic-ICP
 
+> For the 2026-11-18 data with FAST-LIO2 / Point-LIO / DLIO / iG-LIO and the
+> static vs calibrated extrinsic comparison, see
+> [lio_benchmark_20261201.md](lio_benchmark_20261201.md)
+> ([PDF](lio_benchmark_20261201.pdf)).
+
 Date: 2026-10-30. All three ran offline in the persistent
 `smartcar-slam-bench` container on the development machine (24 cores,
 RTX 5060; GLIM and Kinematic were CPU-only). The input is the recorded
