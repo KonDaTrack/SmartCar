@@ -35,13 +35,31 @@
 
 ### B. IMU 旋转到 base_link（z 朝上，`R = diag(1,-1,-1)`），外参换成 `T_base_lidar`
 
-| 算法 | static | calib |
-|---|---|---|
-| FAST-LIO2 | **0.255 / 0.666** | 0.293 / 1.031 |
-| Point-LIO | **0.180 / 0.190** | — |
-| iG-LIO | **0.207 / 0.210** | — |
+完整矩阵（hRMSE / 3D RMSE，米；DLIO 的 baselink 就是 base_link，两种外参均已正确建模）：
 
-同一份数据、同一个物理外参，仅改变 IMU 机体系约定，三套算法从 ~1.1 m 降到 0.18–0.26 m。
+| 算法 | static | calib | path static / calib |
+|---|---|---|---|
+| FAST-LIO2 | 0.255 / 0.666 | 0.293 / 1.031 | 250.2 / 249.3 |
+| Point-LIO | 0.180 / 0.190 | **0.176 / 0.185** | 264.0 / 261.9 |
+| iG-LIO | **0.207 / 0.210** | 0.238 / 0.240 | 259.7 / 259.3 |
+| DLIO | 0.248 / 0.643 | **0.201 / 0.277** | 251.8 / 252.1 |
+
+参考：KISS-SLAM（纯 LiDAR）0.318 / 0.349；RTK 参考路径 248.8 m。
+GLIM 与机体系无关，作为参考：static 0.624 / 1.083，calib 0.692 / 1.465；
+若对 calib 做重力修正则为 0.619 / 0.762。
+
+几点观察：
+
+1. 四套都到 0.18–0.30 m，比 NED 直接输入（1.07–1.13 m）降低了约 4–6 倍。
+2. static 与 calib 的差别：hRMSE 0.4–4.7 cm，3D 0.5–36 cm，方向不一致
+   （FAST-LIO、iG-LIO 偏 static，DLIO 偏 calib，Point-LIO 基本无差）。
+   FAST-LIO 的 static 重复跑（带日志）为 0.256，说明单次结果可复现到毫米级；
+   但外参选择带来的差异仍远小于机体系问题（~0.9 m）。
+3. 水平最好的是 Point-LIO（0.176–0.180 m），其次是 DLIO calib（0.201 m）和
+   iG-LIO static（0.207 m）；FAST-LIO 为 0.255–0.293 m。
+4. z-up 方案把 IMU 当作安装在 base_link 上，0.2 m 的 IMU 安装偏置没有建模
+   （FAST-LIO/Point-LIO/iG-LIO 没有 IMU→body 外参；DLIO 通过 `baselink2imu` 建模了），
+   残差里约 0.1–0.2 m 属于这部分。
 
 ## 结论
 
@@ -53,8 +71,9 @@
    旋转到 base_link 后全部恢复到 0.2 m 量级。
 3. DLIO 之所以一开始就正常，是因为它显式支持 `baselink2imu`，本实验里配置为
    `R=diag(1,-1,-1), t=(0,0,0.2)`，内部已经做了 NED→base 的旋转。
-4. 修正机体系之后，外参选择才成为次要因素：DLIO 与 FAST-LIO 的 3D 误差偏向 calib，
-   FAST-LIO 的水平误差偏向 static，差距约 4–6 cm，属于外参本身的残差量级。
+4. 修正机体系之后，外参选择成为次要因素：hRMSE 只差 0.4–4.7 cm，且方向不一致
+   （FAST-LIO 的 h 和 3D 都偏 static，DLIO 偏 calib，Point-LIO 基本无差，iG-LIO 偏 static）；
+   3D 的差异大一些（0.5–36 cm），但同样取决于算法，而不是某一组外参系统性更好。
 5. 时间偏移不是主因：GLIM 的 td 扫描（-120…0 ms）hRMSE 只在 0.67–1.07 m 之间变化，
    最优 -40 ms 与 0 ms 相差 3 cm。
 
@@ -128,7 +147,8 @@ docker exec lio_bench python3 /lio_ws/gen_lio_configs.py
 docker exec lio_bench /lio_ws/run_all.sh
 
 # 3) z-up 机体系（IMU 经 relay 旋转到 base_link）
-docker exec lio_bench /lio_ws/run_zup_all.sh          # pointlio / iglio
+docker exec lio_bench /lio_ws/run_zup_all.sh          # pointlio / iglio static
+docker exec lio_bench /lio_ws/run_zup_calib_all.sh    # pointlio / iglio calib
 docker exec lio_bench /lio_ws/run_fastlio_zup_var.sh static
 docker exec lio_bench /lio_ws/run_fastlio_zup_var.sh calib
 
