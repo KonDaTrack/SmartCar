@@ -58,6 +58,44 @@
 5. 时间偏移不是主因：GLIM 的 td 扫描（-120…0 ms）hRMSE 只在 0.67–1.07 m 之间变化，
    最优 -40 ms 与 0 ms 相差 3 cm。
 
+## GLIM 是否有同样的问题？
+
+把 prepared bag 里的 IMU 离线旋转到 base_link（`R=diag(1,-1,-1)`），
+`T_lidar_imu` 换成静态的 `T_lidar_base`（`R=Rz(90°)`，`t=(0,-1.2,-1.47)`），
+其余 GLIM 配置不动，重跑：
+
+| GLIM（静态外参） | hRMSE | 3D RMSE | path |
+|---|---|---|---|
+| NED 机体系（原配置） | 0.624 | 1.083 | 244.4 |
+| z-up 机体系 | 0.630 | 1.209 | 244.4 |
+
+两版轨迹经刚体对齐后的差异：**0.18 m RMSE（中位 0.15 m）**；作为对照，
+FAST-LIO / Point-LIO / iG-LIO 的 NED 与 z-up 两版轨迹分别差 **1.10 / 1.05 / 1.01 m**。
+
+结论：**GLIM 对 IMU 机体系不敏感，没有这个问题。** 它的 ~0.6 m 残差属于另一类原因
+（global mapping / 16 线数据下的融合质量），与机体系无关。
+
+## 约定具体在哪里
+
+- FAST-LIO2：`IMU_Processing::IMU_init()` 把初始姿态保持为单位阵
+  （`// state_inout.rot = ...` 那行重力对齐是注释掉的），世界系 = 初始 IMU 机体系，
+  只把 `grav = S2(-mean_acc/|a|·G)` 作为 2-DoF 状态。**没有任何 IMU→base 的外参**：
+  IMU 即 body。
+- Point-LIO / iG-LIO 同样把 IMU 当 body（point_lio 用配置的重力方向对齐初始姿态，
+  iG-LIO 用 mean_acc 构造初始姿态），但在 NED 下同样退化。
+- DLIO 是唯一显式区分 `baselink` 与 `imu` 的实现（`baselink2imu`），所以天然规避。
+- FAST-LIO 日志证据（同一静态外参、同一 bag）：
+
+  | | 结束时刻 `ba` (m/s²) | 重力方向偏移 |
+  |---|---|---|
+  | NED | (0.27, 0.68, -0.01) | ~2.2° |
+  | z-up | (0.00, -0.34, 0.00) | ~1.5° |
+
+  两个版本都存在“重力/零偏缓慢漂移”（驱动是外参的滚转/俯仰残差：static 0.66°、
+  calib 3.4°），但 NED 下约为 z-up 的 2 倍，轨迹因此被拉出 ~1.1 m 的横向弯。
+  同一物理外参、同一数据，仅差 180° 机体系翻转，说明这些实现在该翻转下的
+  ESKF 重力-零偏可观测性/数值上是不对称的；GLIM 没有这个不对称。
+
 ## 复现
 
 工作区：`/home/k/SmartCar/slam-bench/lio_ws`（`src/` 下为四个算法源码，`configs/` 为生成的参数，
@@ -81,6 +119,16 @@ docker exec lio_bench /lio_ws/run_fastlio_est.sh static
 # 5) 评测
 docker exec smartcar-slam-bench /ws/tools/slam_bench/env.sh \
   python3 /ws/tools/slam_bench/eval_lio.py
+
+# 6) GLIM 机体系对比（在 smartcar-slam-bench 容器里跑，需 rosbags）
+#    这些脚本放在 /home/k/SmartCar/slam-bench/，容器内路径为 /results/
+docker exec smartcar-slam-bench /ws/tools/slam_bench/env.sh \
+  python3 /results/convert_imu_zup_bag.py      # 生成 z-up bag
+docker exec smartcar-slam-bench /ws/tools/slam_bench/env.sh \
+  python3 /results/make_glim_zup_cfg.py        # 生成 T_lidar_base 配置
+bash /home/k/SmartCar/slam-bench/run_glim_zup.sh
+docker exec smartcar-slam-bench /ws/tools/slam_bench/env.sh \
+  python3 /results/eval_glim_one.py glim_zup_static
 ```
 
 轨迹与指标在 `/home/k/SmartCar/slam-bench/lio_runs/`（`<algo>_<variant>/odom.tum`、
