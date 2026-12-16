@@ -21,6 +21,11 @@ Docker/Compose command where useful.
 | `clean.sh` | Remove `build/`, `install/`, `log/` |
 | `help.sh` | Print this list |
 
+Native vehicle diagnostics (ROS 1, no Docker) live in
+[`nav_repro/`](nav_repro/README.md): preflight snapshot, rosbag + pose-jump
+monitor for the fixed-route stop issue, system load logging and offline
+analysis.
+
 Notes:
 
 - Scripts source `scripts/common.sh`, which `cd`s to the repo root and loads
