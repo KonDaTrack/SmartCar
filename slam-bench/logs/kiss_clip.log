@@ -1,0 +1,21 @@
+  0%|          | 0/435 [00:00<?, ? frames/s]  5%|▌         | 22/435 [00:00<00:01, 214.76 frames/s] 11%|█         | 48/435 [00:00<00:01, 236.46 frames/s] 17%|█▋        | 73/435 [00:00<00:01, 241.31 frames/s] 23%|██▎       | 98/435 [00:00<00:01, 243.81 frames/s] 28%|██▊       | 123/435 [00:00<00:01, 234.60 frames/s] 34%|███▍      | 147/435 [00:00<00:01, 232.45 frames/s] 39%|███▉      | 171/435 [00:00<00:01, 229.28 frames/s] 45%|████▍     | 194/435 [00:00<00:01, 223.08 frames/s] 50%|████▉     | 217/435 [00:00<00:01, 209.28 frames/s] 55%|█████▍    | 239/435 [00:01<00:01, 190.71 frames/s] 60%|█████▉    | 259/435 [00:01<00:00, 184.34 frames/s] 64%|██████▍   | 278/435 [00:01<00:00, 178.24 frames/s] 68%|██████▊   | 296/435 [00:01<00:00, 171.56 frames/s] 72%|███████▏  | 314/435 [00:01<00:00, 163.51 frames/s] 76%|███████▌  | 331/435 [00:01<00:00, 156.18 frames/s] 80%|███████▉  | 347/435 [00:01<00:00, 144.61 frames/s] 83%|████████▎ | 362/435 [00:01<00:00, 143.47 frames/s] 87%|████████▋ | 377/435 [00:02<00:00, 143.08 frames/s] 90%|█████████ | 392/435 [00:02<00:00, 138.68 frames/s] 93%|█████████▎| 406/435 [00:02<00:00, 135.66 frames/s] 97%|█████████▋| 420/435 [00:02<00:00, 127.34 frames/s]100%|█████████▉| 433/435 [00:02<00:00, 127.20 frames/s]100%|██████████| 435/435 [00:02<00:00, 172.59 frames/s]
+iteration= 0	 chi2= 0.000000	 time= 0.00100075	 cumTime= 0.00100075	 edges= 434	 Delta= 5000	 step= GN	 tries= 1
+iteration= 1	 chi2= 0.000000	 time= 0.000575402	 cumTime= 0.00157615	 edges= 434	 Delta= 2500	 step= GN	 tries= 1
+iteration= 2	 chi2= 0.000000	 time= 0.00384985	 cumTime= 0.005426	 edges= 434	 Delta= 1.73472e-14	 step= Dogleg	 tries= 57
+iteration= 3	 chi2= 0.000000	 time= 0.000551225	 cumTime= 0.00597723	 edges= 434	 Delta= 8.67362e-15	 step= Dogleg	 tries= 1
+iteration= 4	 chi2= 0.000000	 time= 0.000550724	 cumTime= 0.00652795	 edges= 434	 Delta= 4.33681e-15	 step= Dogleg	 tries= 1
+iteration= 5	 chi2= 0.000000	 time= 0.000899735	 cumTime= 0.00742769	 edges= 434	 Delta= 3.38813e-17	 step= Descent	 tries= 7
+mkdir -p failed for path /home/smartcar/.cache/matplotlib: [Errno 13] Permission denied: '/home/smartcar/.cache/matplotlib'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-b0i6pu1s because there was an issue with the default path (/home/smartcar/.cache/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+KissSLAM| Optimize Pose Graph
+KissSLAM| Writing Local Maps on Disk
+0it [00:00, ?it/s]1it [00:00, 584.90it/s]
+ ───────────────────────────────────────────── 
+                    Metric   Value   Units     
+ ───────────────────────────────────────────── 
+         Average Frequency    201    Hz        
+           Average Runtime     5     ms        
+  Number of closures found     0     closures  
+ ───────────────────────────────────────────── 

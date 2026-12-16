@@ -1,0 +1,2936 @@
+Multi thread started 
+lidar_type: 2
+LiDAR-only odometry starts.
+Operating patchwork++...
+[0m[INFO] [1794983913.388961007]: Inititalizing PatchWork++...[0m
+[0m[INFO] [1794983913.393653204]: Sensor Height: 0.850000[0m
+[0m[INFO] [1794983913.393661630]: Num of Iteration: 3[0m
+[0m[INFO] [1794983913.393669965]: Num of LPR: 20[0m
+[0m[INFO] [1794983913.393675035]: Num of min. points: 10[0m
+[0m[INFO] [1794983913.393680896]: Seeds Threshold: 0.300000[0m
+[0m[INFO] [1794983913.393685995]: Distance Threshold: 0.125000[0m
+[0m[INFO] [1794983913.393691916]: Max. range:: 4.000000[0m
+[0m[INFO] [1794983913.393696575]: Min. range:: 1.000000[0m
+[0m[INFO] [1794983913.393706193]: Normal vector threshold: 0.707000[0m
+[0m[INFO] [1794983913.393713797]: adaptive_seed_selection_margin: -1.200000[0m
+[0m[INFO] [1794983913.394334291]: Num. zones: 4[0m
+Num. sectors: 16, 32, 54, 32
+Num. rings: 2, 4, 4, 4
+elevation_thr_: 0.1000, 0.2000, 0.4000, 0.6000 
+flatness_thr_: 0.0000, 0.0000, 0.0000, 0.0000 
+INITIALIZATION COMPLETE
+~~~~/ws/src/GRIL-Calib/ doesn't exist
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+
+Acceleration norm  : 9.80499
+
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[1m[36m[Initialization] Movement detected, data accumulation starts.
+
+
+
+
+[0mCompute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0 -0  0 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 0 -0  0 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0 -0  0 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 0 -0  0 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.04  0.3762 0.06309 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    178.9   -0.3539 -0.008937 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08569 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.69  0.4177 0.06872 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3514 0.002056 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.07968 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -16.73   1.742 -0.2562 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.8  -0.3418 -0.02915 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5388 m
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.23  0.3423 0.05799 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9    -0.35 -0.03689 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08932 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.34  0.3429 0.05535 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3572 -0.04576 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.07389 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 12.59  1.048 0.1155 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3466 -0.04408 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.02577 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 13.76  1.125 0.1358 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3479 -0.04354 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.005372 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  11.55  0.1139 0.01153 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3516 -0.05727 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.04541 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 13.29 0.9336 0.1088 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3905 -0.06722 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.01328 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m      8.3  -0.02458 -0.001783 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3851 -0.05973 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1046 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 15.14   1.03 0.1368 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3696 -0.07003 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.01991 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0.7109  0.3949 0.00245 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3642 -0.07083 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.237 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.72  0.3258 0.05369 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3534 -0.07855 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08057 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.74  0.3604 0.05945 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3471 -0.07928 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08056 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.574  0.5971 0.01341 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.9  -0.3717 -0.09459 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2057 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  17.77  0.3744 0.05852 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m     179   -1.285 -0.07735 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06302 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -11.25   3.326 -0.3276 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.9  -2.003 -0.1441 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4674 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 11.66  9.133 0.9342 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.9 -2.659 -0.329 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.05296 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.412   11.02 -0.2327 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1  -3.246 -0.5562 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3104 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.792   11.61 -0.1822 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1   -3.51 -0.9312 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2957 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.268    11.1 -0.2203 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -3.436  -1.39 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3156 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.606   11.95 -0.2728 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.8  -1.79 -2.207 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3438 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.484   11.26 -0.2448 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.8 0.1193 -2.746 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3209 m
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -2.39   12.73 -0.2665 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179 1.643 -2.81 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3094 m
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.773   12.01 -0.2916 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1  2.758 -2.586 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3166 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -11.35   0.4582 -0.04551 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3  2.491 -2.532 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4499 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.267   12.81 -0.2544 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3  1.662 -2.477 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3155 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.391   13.52 -0.2835 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m179.3 1.301 -2.43 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3032 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.525   12.01 -0.2655 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1  1.745 -2.426 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3102 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.8015     12.9 -0.09062 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1  1.195 -2.459 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.278 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.76    0.26 0.04294 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 0.6532  -2.19 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08022 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 34.11  2.272 0.6973 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 0.3197 -1.918 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.3489 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.477   12.28 -0.1589 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m     179 -0.06069   -1.632 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2909 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.674   12.27 -0.1799 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.2382  -1.296 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2941 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.87  0.3251 0.05401 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    179 -0.4993 -0.9917 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08244 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.089   11.69 -0.2139 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.4496 -0.7859 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3112 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-0.8099   12.33 -0.0875 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1  -0.443 -0.3172 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.277 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.8607    12.16 -0.09165 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.4383   2.368 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2765 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.046   12.02 -0.1102 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -0.418  2.334 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2784 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.9381    12.15 -0.09981 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -0.597   2.53 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2806 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0.9068   12.03 0.09553 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -0.678  3.525 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2558 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.626   11.02 -0.2534 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -0.555  2.973 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.308 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.623   11.74 -0.1668 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 -0.6039 0.04495 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2942 m
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -15.47   1.279 -0.1737 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.5337   2.546 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5164 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.06675     12.42 -0.007263 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.7786   2.551 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2629 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -3.389   10.04 -0.2978 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -1.645  2.621 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3317 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.8572    11.94 -0.08964 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 -1.581  2.605 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.275 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.5071    11.76 -0.05223 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 -1.246  2.591 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2826 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.1295    11.86 -0.01346 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 -0.9714   2.564 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2751 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0.009324     12.08 0.0009867 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 -0.843  2.535 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2634 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0.06293    11.99 0.006608 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.7282   2.498 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2652 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.7338    11.94 -0.07672 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 -0.8633   2.502 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2772 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.928   11.54 -0.1949 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -1.693  2.424 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3336 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 1.296  12.55 0.1425 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 -2.027  2.186 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2448 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 0.4134   12.57 0.04553 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179 -2.69 1.668 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2481 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -14.2   1.626 -0.2026 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.7 -3.163 0.9506 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4979 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -14.42  0.9377 -0.1186 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.9 -3.234 0.1932 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5007 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 4.975   11.4 0.4968 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.6  -2.427 -0.7834 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1935 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m17.57 6.882 1.065 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.6 -0.2849  -1.504 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.0724 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -1.78   13.22 -0.2063 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m178.4 1.258 -1.69 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.297 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -9.494   2.374 -0.1971 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.8  2.037 -1.595 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4355 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.754   12.37 -0.2986 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    179  0.6186 -0.9597 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3136 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 25.96  1.223 0.2818 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 -0.9854   8.911 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.21 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m10.62 10.93 1.019 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.9 -0.6878   26.91 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.07506 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.77  0.4432 0.07724 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m179.5 1.124 33.05 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.09925 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-18.58 -2.453 0.4012 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m179.5 1.195  33.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5601 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-15.04 -3.916 0.5173 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 0.6345  33.37 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.509 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.972   1.096 0.02843 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 0.2444  33.42 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1922 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-18.43 -2.444 0.3967 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    179 0.03296   33.35 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5596 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -1.436    2.116 -0.02652 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.9 -0.1117   33.23 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2731 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  17.73  0.2276 0.03549 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.8 -0.2272   33.09 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06203 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.03  0.2042 0.03423 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.6 0.09541   35.08 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08565 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-11.87 -2.684  0.279 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.4 0.1546  40.02 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4558 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-10.93 -1.801 0.1723 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.3 0.05296   45.18 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4424 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-11.24 -1.017 0.1001 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.5 0.01592   52.58 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4485 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 17.93 0.2669 0.0421 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.5 -0.2036   61.78 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06536 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  20.77 -0.6307 -0.1156 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.5 -1.478  66.84 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.1224 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.62  1.203 0.1972 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.4 -1.537  67.25 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08206 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.13   0.177 0.02984 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.5 -1.388  67.44 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08716 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   17.8  0.2952 0.04622 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.7 -1.628  68.02 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06317 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   16.59  -0.1022 -0.01489 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.7 -1.989  73.79 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.04234 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -8.847 -0.08289 0.006412 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -1.709  87.03 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4175 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -7.044   3.716 -0.2288 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 -1.387  102.1 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3895 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  0% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -9.245   3.553 -0.2873 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.7 -1.275  116.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.425 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -3.835   8.128 -0.2725 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.9 -0.9582   129.9 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3454 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.391   7.327 -0.1531 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.6 0.1078  133.7 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3935 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -2.891   6.803 -0.1719 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 0.05804     135 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3521 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-10.04 -2.859 0.2511 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.5 -1.162  137.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4441 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -6.592   1.913 -0.1102 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.2183     140 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3913 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-14.91 -5.228 0.6843 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m179.3 1.075 140.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5667 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-13.86 -5.048 0.6137 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 0.5044  140.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5759 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-6.358 -3.947 0.2193 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 -1.166  143.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.663 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -1.352    1.546 -0.01825 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -2.392  150.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5268 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 6.733  6.994 0.4119 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.6 -1.547    148 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1013 m
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 4.838  7.779 0.3291 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.1 -0.4978   149.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1132 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m26.28 6.305 1.473 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.3 0.3885  158.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.2522 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m      1.48   -0.05019 -0.0006481 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.2 0.6663  160.6 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1886 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -23.9  5.001 -1.059 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 -0.8052   164.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.6041 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m25.66 6.485 1.478 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.4 -1.074  176.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.2392 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 3.926  3.367 0.1154 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.6 -0.8849  -168.8 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1686 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -10.7 -1.458 0.1365 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 -0.7952  -162.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4397 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  1% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-14.15 -3.114 0.3866 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.4521    -164 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5054 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  2% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -9.731 -0.02182 0.001857 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.2 -0.2387  -176.6 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4234 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Y Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  2% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-6.555 -9.564  0.549 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.5 -0.1803   169.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3665 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  2% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  29.13 -0.4687 -0.1218 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.3 -0.7793   154.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.2671 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-17.44 -1.789 0.2744 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.3 -0.6214   142.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.546 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [                              ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  8.602  -11.74 -0.8858 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.3 -0.8426   130.7 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1023 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[33mRotation around Lidar X Axis: [33m  0% [                              ]
+[0m[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.96   0.438 0.07312 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.5 -0.5036   121.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08529 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   14.18  -0.5678 -0.07059 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.8 -1.284  111.9 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.004159 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  17.83     0.2 0.03137 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.1 -1.615  104.6 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06459 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 14.87 0.9127 0.1191 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.4 -2.145  104.1 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.01527 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.75 0.2635 0.0435 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.2 -1.336  108.9 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08132 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 15.89  1.194 0.1666 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    178 -0.5088   115.7 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.03466 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  16.83  0.4749 0.07027 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.2 -1.717  126.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.04719 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  3% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.16 0.8174 0.1306 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.3 -1.544  140.9 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.07333 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  4% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  1.368   1.198 0.01431 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.4 -1.403  153.3 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2207 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  4% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.724   1.993 0.04739 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.3 -0.6607   168.7 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1971 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  5% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 23.9 5.644 1.196 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    179 -0.6958    -175 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.2076 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  5% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  3.515   2.689 0.08254 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.9 -0.5692    -159 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1769 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  5% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m24.33  5.78 1.247 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m-179.7 -1.338 -143.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.214 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  6% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-11.96  10.21 -1.072 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m-179.9 -1.476 -127.4 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3115 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  6% [|                             ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  -12.8  0.9746 -0.1093 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.9 -1.269 -112.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4706 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  6% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 72.4 27.39 20.22 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   180 -1.133 -96.45 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.9795 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  7% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -1.826   11.73 -0.1876 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m -179.6 -0.6459  -83.43 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2814 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  7% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m17.09 6.967 1.048 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m -179.7 -0.6982  -67.66 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06676 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  7% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.86   0.261 0.04334 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m-179.8 -1.785 -50.81 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08337 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  8% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 4.182  12.15 0.4453 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m-179.9 -1.448 -37.79 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1876 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  8% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.9 0.1737 0.0289 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  -180 -1.309 -23.49 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08421 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  9% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.01   0.187 0.03132 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m-179.9 -1.257 -8.513 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08772 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  9% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   17.17 -0.08496 -0.01282 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.7 0.07564   3.909 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.05363 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  9% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  13.69  0.7884 0.09463 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 -0.2782   4.978 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.005798 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  9% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 17.73 0.6567 0.1024 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -1.023 -0.186 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06071 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m  9% [||                            ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.6982    3.209 -0.01956 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.1 -1.251 -12.86 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2766 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 10% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   17.35  0.04856 0.007408 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   179 -1.567 -24.68 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.05688 m
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 10% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m    7.879  -0.05183 -0.003569 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.4 -1.425 -38.68 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1138 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 11% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -21.4 -3.372 0.6374 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.5 -1.252  -54.6 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.6061 m
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 11% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   15.9  0.2143 0.02993 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.9  -1.24 -69.45 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.03006 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 12% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   7.42  0.3157 0.02047 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  178.2 -0.9619  -82.99 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1198 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 12% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 19.04 0.5977 0.1002 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.7 -1.443 -99.05 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08597 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 13% [|||                           ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m18.73 0.831 0.137 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.8  -1.37 -112.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08248 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 13% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.804   2.509 0.06141 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.7 -1.299 -130.1 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1927 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 14% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.61 0.7961 0.1304 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.7 -0.9984  -144.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.07978 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 14% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.633   1.858 0.04271 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.3 -0.809 -160.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1986 m
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 15% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  2.871   1.384 0.03469 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  176.8 -0.8094  -176.8 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1978 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 16% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  21.93  -1.542 -0.2988 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  176.4 -0.7333   168.9 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.1724 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 16% [||||                          ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 1.934  1.002 0.0169 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 176.9 -1.422  155.6 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2156 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 16% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-11.75 -1.533 0.1577 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m    176 -0.9858   142.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.4632 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 17% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-14.72 -4.234  0.547 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 176.1 -1.795  128.1 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.5085 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 17% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 12.45 -10.23 -1.119 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.6 -1.788    116 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.002003 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 18% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.72 0.7884 0.1299 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 177.8 -1.924  108.2 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08251 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 18% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 18.64 0.6532 0.1072 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  177.9 -0.7678   98.57 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08101 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 18% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   13.57  -0.5227 -0.06217 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m     178 -0.00301     85.7 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.01229 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   17.81  -0.1114 -0.01746 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m     178 0.004696    77.48 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06451 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   13.83  -0.4812 -0.05833 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.3 0.2743  77.35 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.007871 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   19.33  -0.1375 -0.02342 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   178.5 -0.01881     77.5 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.09231 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  17.61 0.07745   0.012 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.8 0.9766  76.24 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.06087 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m   3.318   0.3439 0.009959 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   179 0.4174  67.71 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.1888 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 19.74  3.261 0.5677 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 178.9 0.5647  56.61 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.1192 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 19% [|||||                         ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  19.43  0.2839 0.04859 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m   179 0.2636  45.84 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.09442 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 20% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  18.74 0.07164 0.01182 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 0.02416   33.36 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.08124 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 20% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 10.6  11.3 1.052 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.6 -0.3727   21.48 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.0785 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 2.607  11.76 0.2684 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.7 -0.543  13.07 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2078 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m 1.013  11.68 0.1035 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.7 -1.129   5.69 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.259 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Use given offset time.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-2.241  12.22  -0.24 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m 179.5 -1.164  5.217 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.3036 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-0.8904   13.22 -0.1032 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.4 -0.9696   5.171 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2867 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.3188    11.93 -0.03332 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 -0.8093   5.172 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2724 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  1.25  12.81 0.1403 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.3 -0.7117   5.175 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2449 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-0.9847   13.24 -0.1142 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.6301   5.201 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2882 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m-0.9441   13.29   -0.11 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.5762   5.194 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2814 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m22.75 5.386 1.084 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.5482   5.193 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.1468 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m22.06 5.739  1.12 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.5341   5.218 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m-0.1347 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m  1.12   12.7 0.1247 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.5099   5.237 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2476 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[2J[H[3A[1m[36m[Data accumulation] [1m[32mRotation around Lidar X Axis complete! [0m
+[1m[36m[Data accumulation] [1m[32mRotation around Lidar Y Axis complete! [0m
+[1m[36m[Data accumulation] [1m[33mRotation around Lidar Z Axis: [33m 21% [||||||                        ]
+[0m[1m[95m[Rotation matrix Ground to LiDAR (euler)] [0m -0.7233    13.09 -0.08299 deg
+[1m[95m[Rotation matrix Ground to IMU (euler)] [0m  179.2 -0.4916   5.251 deg
+[1m[95m[Estimated LiDAR sensor height] : [0m0.2897 m
+Compute offset time using constant rotation model.
+Compute offset time using constant rotation model.
+[33m[WARN] [1794984092.900944711]: catch sig 2[0m
+... logging to /root/.ros/log/ab725a8c-e31a-11f1-b365-9cc7d35d411c/roslaunch-k-4237.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/ws/src/GRIL-Calib/launch/smartcar.launch
+[1mstarted roslaunch server http://k:38123/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /calibration/acc_factor: 1.0
+ * /calibration/bound_th: 0.3
+ * /calibration/cut_frame: False
+ * /calibration/cut_frame_num: 1
+ * /calibration/data_accum_length: 150
+ * /calibration/ground_factor: 5.0
+ * /calibration/gyro_factor: 10.0
+ * /calibration/imu_sensor_height: 0.43
+ * /calibration/mean_acc_norm: 9.81
+ * /calibration/orig_odom_freq: 10
+ * /calibration/set_boundary: False
+ * /calibration/trans_IL_x: 0.0
+ * /calibration/trans_IL_y: 0.0
+ * /calibration/trans_IL_z: 0.0
+ * /calibration/verbose: True
+ * /calibration/x_accumulate: 0.01
+ * /calibration/y_accumulate: 0.01
+ * /calibration/z_accumulate: 0.3
+ * /common/imu_topic: /imu/data
+ * /common/lid_topic: /lslidar_point_cloud
+ * /cube_side_length: 1000.0
+ * /mapping/acc_cov: 0.5
+ * /mapping/det_range: 200.0
+ * /mapping/filter_size_map: 0.5
+ * /mapping/filter_size_surf: 0.5
+ * /mapping/ground_cov: 100.0
+ * /mapping/gyr_cov: 0.5
+ * /max_iteration: 5
+ * /patchworkpp/RNR_intensity_thr: 0.2
+ * /patchworkpp/RNR_ver_angle_thr: -15.0
+ * /patchworkpp/adaptive_seed_selection_margin: -1.2
+ * /patchworkpp/czm/elevation_thresholds: [0.1, 0.2, 0.4, 0.6]
+ * /patchworkpp/czm/flatness_thresholds: [0.0, 0.0, 0.0, 0.0]
+ * /patchworkpp/czm/mum_rings_each_zone: [2, 4, 4, 4]
+ * /patchworkpp/czm/num_sectors_each_zone: [16, 32, 54, 32]
+ * /patchworkpp/czm/num_zones: 4
+ * /patchworkpp/enable_RNR: True
+ * /patchworkpp/enable_RVPF: True
+ * /patchworkpp/enable_TGR: True
+ * /patchworkpp/max_r: 4.0
+ * /patchworkpp/min_r: 1.0
+ * /patchworkpp/mode: czm
+ * /patchworkpp/num_iter: 3
+ * /patchworkpp/num_lpr: 20
+ * /patchworkpp/num_min_pts: 10
+ * /patchworkpp/sensor_height: 0.85
+ * /patchworkpp/th_dist: 0.125
+ * /patchworkpp/th_dist_v: 0.1
+ * /patchworkpp/th_seeds: 0.3
+ * /patchworkpp/th_seeds_v: 0.25
+ * /patchworkpp/uprightness_thr: 0.707
+ * /patchworkpp/verbose: False
+ * /patchworkpp/visualize: True
+ * /pcd_save/interval: -1
+ * /pcd_save/pcd_save_en: False
+ * /point_filter_num: 3
+ * /preprocess/blind: 0.5
+ * /preprocess/feature_extract_en: False
+ * /preprocess/lidar_type: 2
+ * /preprocess/scan_line: 16
+ * /publish/dense_publish_en: False
+ * /publish/path_en: True
+ * /publish/scan_bodyframe_pub_en: True
+ * /publish/scan_publish_en: True
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /trajectory_save/traj_file_path: /root/catkin_ws/s...
+ * /trajectory_save/traj_save_en: True
+
+NODES
+  /
+    laserMapping (gril_calib/gril_calib)
+
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/ws/src/GRIL-Calib/launch/smartcar.launch http://localhost:11311
+[1mprocess[laserMapping-1]: started with pid [4252][0m
+[laserMapping-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

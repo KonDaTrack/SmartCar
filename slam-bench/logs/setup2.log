@@ -1,0 +1,380 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+build-essential is already the newest version (12.9ubuntu3).
+lsb-release is already the newest version (11.1.0ubuntu4).
+ccache is already the newest version (4.5.1-1).
+libeigen3-dev is already the newest version (3.4.0-2ubuntu2).
+libsuitesparse-dev is already the newest version (1:5.10.1+dfsg-4build1).
+libtbb-dev is already the newest version (2021.5.0-7ubuntu2).
+ninja-build is already the newest version (1.10.1-1).
+ca-certificates is already the newest version (20260816ubuntu0.22.04.1).
+cmake is already the newest version (3.22.1-1ubuntu1.22.04.2).
+curl is already the newest version (7.81.0-1ubuntu1.30).
+gnupg is already the newest version (2.2.27-3ubuntu2.5).
+python3-dev is already the newest version (3.10.6-1~22.04.1).
+python3-pip is already the newest version (22.0.2+dfsg-1ubuntu0.7).
+python3-venv is already the newest version (3.10.6-1~22.04.1).
+ros-humble-laser-geometry is already the newest version (2.4.1-1jammy.20260915.220558).
+ros-humble-laser-geometry set to manually installed.
+ros-humble-rclcpp-components is already the newest version (16.0.21-1jammy.20260907.223024).
+ros-humble-rclcpp-components set to manually installed.
+ros-humble-rosbag2-cpp is already the newest version (0.15.17-1jammy.20260908.090019).
+ros-humble-rosbag2-cpp set to manually installed.
+ros-humble-rosbag2-storage is already the newest version (0.15.17-1jammy.20260908.083948).
+ros-humble-rosbag2-storage set to manually installed.
+ros-humble-sophus is already the newest version (1.22.9102-2jammy.20260226.005142).
+0 upgraded, 0 newly installed, 0 to remove and 442 not upgraded.
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libboost-all-dev is already the newest version (1.74.0.3ubuntu7).
+libglfw3-dev is already the newest version (3.3.6-1).
+libmetis-dev is already the newest version (5.1.0.dfsg-7build2).
+libgtsam-notbb-dev is already the newest version (4.3.0).
+libgtsam-points-dev is already the newest version (1.2.2).
+libiridescence-dev is already the newest version (1.0.2).
+ros-humble-glim-ros is already the newest version (1.2.2-0jammy).
+0 upgraded, 0 newly installed, 0 to remove and 442 not upgraded.
+Starting >>> kinematic_icp
+Finished <<< kinematic_icp [26.4s]
+
+Summary: 1 package finished [26.5s]
+Requirement already satisfied: pip in /usr/lib/python3/dist-packages (22.0.2)
+Collecting pip
+  Downloading pip-26.2.2-py3-none-any.whl (1.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 2.5 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.0.2
+    Not uninstalling pip at /usr/lib/python3/dist-packages, outside environment /usr
+    Can't uninstall 'pip'. No files were found to uninstall.
+Successfully installed pip-26.2.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Collecting kiss-slam
+  Downloading kiss_slam-0.0.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.7 kB)
+Collecting rosbags
+  Downloading rosbags-0.11.9-py3-none-any.whl.metadata (5.1 kB)
+Collecting evo
+  Downloading evo-1.38.0-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: matplotlib in /usr/lib/python3/dist-packages (3.5.1)
+Collecting pandas
+  Downloading pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Requirement already satisfied: pyyaml in /usr/lib/python3/dist-packages (5.4.1)
+Collecting kiss-icp>=1.2.3 (from kiss-slam)
+  Downloading kiss_icp-1.3.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.5 kB)
+Collecting map_closures>=2.0.2 (from kiss-slam)
+  Downloading map_closures-2.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.0 kB)
+Collecting open3d>=0.19.0 (from kiss-slam)
+  Downloading open3d-0.20.0-cp310-cp310-manylinux_2_35_x86_64.whl.metadata (4.7 kB)
+Requirement already satisfied: numpy in /usr/lib/python3/dist-packages (from kiss-slam) (1.21.5)
+Collecting pydantic>=2 (from kiss-slam)
+  Downloading pydantic-2.14.2-py3-none-any.whl.metadata (137 kB)
+Collecting tqdm (from kiss-slam)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting pydantic-settings (from kiss-slam)
+  Downloading pydantic_settings-2.15.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting apsw (from rosbags)
+  Downloading apsw-3.54.0.0-cp310-cp310-manylinux_2_28_x86_64.whl.metadata (4.4 kB)
+Collecting backports.zstd (from rosbags)
+  Downloading backports_zstd-1.8.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.8 kB)
+Requirement already satisfied: lz4 in /usr/lib/python3/dist-packages (from rosbags) (3.1.3+dfsg)
+Collecting ruamel.yaml (from rosbags)
+  Downloading ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
+Collecting typing_extensions>=4.5 (from rosbags)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: argcomplete in /usr/lib/python3/dist-packages (from evo) (1.8.1)
+Collecting colorama>=0.3 (from evo)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+Collecting natsort (from evo)
+  Downloading natsort-8.4.0-py3-none-any.whl.metadata (21 kB)
+Collecting numexpr>=2.7.3 (from evo)
+  Downloading numexpr-2.14.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+Requirement already satisfied: packaging in /usr/lib/python3/dist-packages (from evo) (21.3)
+Requirement already satisfied: pillow in /usr/lib/python3/dist-packages (from evo) (9.0.1)
+Requirement already satisfied: pygments in /usr/lib/python3/dist-packages (from evo) (2.11.2)
+Requirement already satisfied: scipy>=1.2 in /usr/lib/python3/dist-packages (from evo) (1.8.0)
+Collecting seaborn>=0.9 (from evo)
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.5 kB)
+Requirement already satisfied: cycler>=0.10 in /usr/lib/python3/dist-packages (from matplotlib) (0.11.0)
+Requirement already satisfied: fonttools>=4.22.0 in /usr/lib/python3/dist-packages (from matplotlib) (4.29.1)
+Requirement already satisfied: kiwisolver>=1.3.1 in /usr/lib/python3/dist-packages (from matplotlib) (1.3.2)
+Collecting numpy (from kiss-slam)
+  Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil>=2.7 in /usr/lib/python3/dist-packages (from matplotlib) (2.8.1)
+Collecting python-dateutil>=2.7 (from matplotlib)
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+Requirement already satisfied: pytz>=2020.1 in /usr/lib/python3/dist-packages (from pandas) (2022.1)
+Collecting tzdata>=2022.7 (from pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting pyquaternion (from kiss-icp>=1.2.3->kiss-slam)
+  Downloading pyquaternion-0.9.9-py3-none-any.whl.metadata (1.4 kB)
+Collecting rich (from kiss-icp>=1.2.3->kiss-slam)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting typer>=0.6.0 (from typer[all]>=0.6.0->kiss-icp>=1.2.3->kiss-slam)
+  Downloading typer-0.27.3-py3-none-any.whl.metadata (16 kB)
+Collecting scipy>=1.2 (from evo)
+  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting pydantic>=2 (from kiss-slam)
+  Downloading pydantic-2.13.5-py3-none-any.whl.metadata (110 kB)
+Collecting pydantic-settings (from kiss-slam)
+  Downloading pydantic_settings-2.14.2-py3-none-any.whl.metadata (3.4 kB)
+Collecting typer>=0.6.0 (from typer[all]>=0.6.0->kiss-icp>=1.2.3->kiss-slam)
+  Downloading typer-0.25.1-py3-none-any.whl.metadata (15 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2->kiss-slam)
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.46.5 (from pydantic>=2->kiss-slam)
+  Downloading pydantic_core-2.46.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic>=2->kiss-slam)
+  Downloading typing_inspection-0.4.4-py3-none-any.whl.metadata (2.6 kB)
+Collecting python-dotenv>=0.21.0 (from pydantic-settings->kiss-slam)
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting click>=8.2.1 (from typer>=0.6.0->typer[all]>=0.6.0->kiss-icp>=1.2.3->kiss-slam)
+  Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting shellingham>=1.3.0 (from typer>=0.6.0->typer[all]>=0.6.0->kiss-icp>=1.2.3->kiss-slam)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting annotated-doc>=0.0.2 (from typer>=0.6.0->typer[all]>=0.6.0->kiss-icp>=1.2.3->kiss-slam)
+  Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+WARNING: typer 0.25.1 does not provide the extra 'all'
+Collecting dash>=2.6.0 (from open3d>=0.19.0->kiss-slam)
+  Downloading dash-4.5.0-py3-none-any.whl.metadata (11 kB)
+Collecting werkzeug>=3.0.0 (from open3d>=0.19.0->kiss-slam)
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting flask>=3.0.0 (from open3d>=0.19.0->kiss-slam)
+  Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting nbformat>=5.7.0 (from open3d>=0.19.0->kiss-slam)
+  Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+Collecting configargparse (from open3d>=0.19.0->kiss-slam)
+  Downloading configargparse-1.9.0-py3-none-any.whl.metadata (24 kB)
+Collecting ipywidgets>=8.0.4 (from open3d>=0.19.0->kiss-slam)
+  Downloading ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+Collecting plotly>=5.0.0 (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading plotly-7.1.0-py3-none-any.whl.metadata (8.8 kB)
+Requirement already satisfied: importlib-metadata in /usr/lib/python3/dist-packages (from dash>=2.6.0->open3d>=0.19.0->kiss-slam) (4.6.4)
+Collecting requests (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting retrying (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading retrying-1.4.2-py3-none-any.whl.metadata (5.5 kB)
+Collecting nest-asyncio (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading nest_asyncio-1.6.0-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: setuptools in /usr/lib/python3/dist-packages (from dash>=2.6.0->open3d>=0.19.0->kiss-slam) (59.6.0)
+Collecting janus>=1.0.0 (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading janus-2.0.0-py3-none-any.whl.metadata (5.3 kB)
+Collecting comm (from dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+Collecting blinker>=1.9.0 (from flask>=3.0.0->open3d>=0.19.0->kiss-slam)
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask>=3.0.0->open3d>=0.19.0->kiss-slam)
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask>=3.0.0->open3d>=0.19.0->kiss-slam)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask>=3.0.0->open3d>=0.19.0->kiss-slam)
+  Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting ipython>=6.1.0 (from ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading ipython-8.39.0-py3-none-any.whl.metadata (5.1 kB)
+Collecting traitlets>=4.3.1 (from ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+Collecting widgetsnbextension~=4.0.16 (from ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+Requirement already satisfied: decorator in /usr/lib/python3/dist-packages (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam) (4.4.2)
+Collecting exceptiongroup (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading exceptiongroup-1.3.1-py3-none-any.whl.metadata (6.7 kB)
+Collecting jedi>=0.16 (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading jedi-0.20.1-py2.py3-none-any.whl.metadata (23 kB)
+Collecting matplotlib-inline (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+Collecting pexpect>4.3 (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+Collecting stack_data (from ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading wcwidth-0.9.4-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (23 kB)
+Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.16->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+Collecting fastjsonschema>=2.15 (from nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading fastjsonschema-2.22.2-py3-none-any.whl.metadata (2.1 kB)
+Collecting jsonschema>=2.6 (from nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting jupyter-core!=5.0.*,>=4.12 (from nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+Collecting platformdirs>=2.5 (from jupyter-core!=5.0.*,>=4.12->nbformat>=5.7.0->open3d>=0.19.0->kiss-slam)
+  Downloading platformdirs-4.12.4-py3-none-any.whl.metadata (5.5 kB)
+Collecting ptyprocess>=0.5 (from pexpect>4.3->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+Collecting narwhals>=1.15.1 (from plotly>=5.0.0->dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading narwhals-2.28.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: six>=1.6 in /usr/lib/python3/dist-packages (from python-dateutil>=2.7->matplotlib) (1.16.0)
+Collecting markdown-it-py>=2.2.0 (from rich->kiss-icp>=1.2.3->kiss-slam)
+  Downloading markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting pygments (from evo)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->kiss-icp>=1.2.3->kiss-slam)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting charset_normalizer<4,>=2 (from requests->dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+Collecting idna<4,>=2.5 (from requests->dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->dash>=2.6.0->open3d>=0.19.0->kiss-slam)
+  Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Collecting executing>=1.2.0 (from stack_data->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+Collecting asttokens>=2.1.0 (from stack_data->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+Collecting pure-eval (from stack_data->ipython>=6.1.0->ipywidgets>=8.0.4->open3d>=0.19.0->kiss-slam)
+  Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+Downloading kiss_slam-0.0.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (783 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 783.5/783.5 kB 1.9 MB/s  0:00:00
+Downloading rosbags-0.11.9-py3-none-any.whl (151 kB)
+Downloading evo-1.38.0-py3-none-any.whl (165 kB)
+Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 2.4 MB/s  0:00:03
+Downloading pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 2.1 MB/s  0:00:05
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (325 kB)
+Downloading kiss_icp-1.3.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (460 kB)
+Downloading map_closures-2.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (57.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.0/57.0 MB 2.3 MB/s  0:00:24
+Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 1.8 MB/s  0:00:09
+Downloading pydantic-2.13.5-py3-none-any.whl (472 kB)
+Downloading pydantic_core-2.46.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 2.3 MB/s  0:00:00
+Downloading pydantic_settings-2.14.2-py3-none-any.whl (61 kB)
+Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 2.7 MB/s  0:00:14
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading typer-0.25.1-py3-none-any.whl (58 kB)
+Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading click-8.5.0-py3-none-any.whl (125 kB)
+Downloading numexpr-2.14.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (440 kB)
+Downloading open3d-0.20.0-cp310-cp310-manylinux_2_35_x86_64.whl (400.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 400.8/400.8 MB 3.3 MB/s  0:03:11
+Downloading dash-4.5.0-py3-none-any.whl (9.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 3.2 MB/s  0:00:02
+Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 3.6 MB/s  0:00:00
+Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+Downloading ipython-8.39.0-py3-none-any.whl (831 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 831.8/831.8 kB 4.2 MB/s  0:00:00
+Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading janus-2.0.0-py3-none-any.whl (12 kB)
+Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 3.7 MB/s  0:00:01
+Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+Downloading fastjsonschema-2.22.2-py3-none-any.whl (27 kB)
+Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Downloading platformdirs-4.12.4-py3-none-any.whl (32 kB)
+Downloading plotly-7.1.0-py3-none-any.whl (9.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 4.4 MB/s  0:00:02
+Downloading narwhals-2.28.0-py3-none-any.whl (490 kB)
+Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 5.2 MB/s  0:00:00
+Downloading markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (390 kB)
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading wcwidth-0.9.4-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (785 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 785.9/785.9 kB 4.6 MB/s  0:00:00
+Downloading apsw-3.54.0.0-cp310-cp310-manylinux_2_28_x86_64.whl (3.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 3.3 MB/s  0:00:01
+Downloading backports_zstd-1.8.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (493 kB)
+Downloading configargparse-1.9.0-py3-none-any.whl (37 kB)
+Downloading exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Downloading natsort-8.4.0-py3-none-any.whl (38 kB)
+Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+Downloading pyquaternion-0.9.9-py3-none-any.whl (14 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (271 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+Downloading retrying-1.4.2-py3-none-any.whl (10 kB)
+Downloading ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+Installing collected packages: pure-eval, ptyprocess, widgetsnbextension, wcwidth, urllib3, tzdata, typing_extensions, traitlets, tqdm, shellingham, ruamel.yaml, rpds-py, retrying, python-dotenv, pyparsing, pygments, platformdirs, pexpect, parso, numpy, nest-asyncio, natsort, narwhals, mdurl, markupsafe, jupyterlab_widgets, janus, itsdangerous, idna, fastjsonschema, executing, configargparse, comm, colorama, click, charset_normalizer, certifi, blinker, backports.zstd, attrs, asttokens, apsw, annotated-types, annotated-doc, werkzeug, typing-inspection, stack_data, scipy, rosbags, requests, referencing, python-dateutil, pyquaternion, pydantic-core, prompt_toolkit, plotly, numexpr, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, exceptiongroup, contourpy, rich, pydantic, pandas, matplotlib, jsonschema-specifications, ipython, flask, typer, seaborn, pydantic-settings, jsonschema, ipywidgets, dash, nbformat, evo, open3d, kiss-icp, map_closures, kiss-slam
+  Attempting uninstall: pyparsing
+    Found existing installation: pyparsing 2.4.7
+    Uninstalling pyparsing-2.4.7:
+      Successfully uninstalled pyparsing-2.4.7
+  Attempting uninstall: pygments
+    Found existing installation: Pygments 2.11.2
+    Uninstalling Pygments-2.11.2:
+      Successfully uninstalled Pygments-2.11.2
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.21.5
+    Uninstalling numpy-1.21.5:
+      Successfully uninstalled numpy-1.21.5
+  Attempting uninstall: attrs
+    Found existing installation: attrs 21.2.0
+    Uninstalling attrs-21.2.0:
+      Successfully uninstalled attrs-21.2.0
+  Attempting uninstall: scipy
+    Found existing installation: scipy 1.8.0
+    Uninstalling scipy-1.8.0:
+      Successfully uninstalled scipy-1.8.0
+  Attempting uninstall: python-dateutil
+    Found existing installation: python-dateutil 2.8.1
+    Uninstalling python-dateutil-2.8.1:
+      Successfully uninstalled python-dateutil-2.8.1
+  Attempting uninstall: matplotlib
+    Found existing installation: matplotlib 3.5.1
+    Uninstalling matplotlib-3.5.1:
+      Successfully uninstalled matplotlib-3.5.1
+
+Successfully installed annotated-doc-0.0.5 annotated-types-0.8.0 apsw-3.54.0.0 asttokens-3.0.2 attrs-26.1.0 backports.zstd-1.8.0 blinker-1.9.0 certifi-2026.10.23 charset_normalizer-3.5.2 click-8.5.0 colorama-0.4.6 comm-0.2.3 configargparse-1.9.0 contourpy-1.3.2 dash-4.5.0 evo-1.38.0 exceptiongroup-1.3.1 executing-2.3.0 fastjsonschema-2.22.2 flask-3.1.3 idna-3.20 ipython-8.39.0 ipywidgets-8.1.9 itsdangerous-2.2.0 janus-2.0.0 jedi-0.20.1 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-core-5.9.1 jupyterlab_widgets-3.0.17 kiss-icp-1.3.0 kiss-slam-0.0.2 map_closures-2.2.0 markdown-it-py-4.2.0 markupsafe-3.0.4 matplotlib-3.10.9 matplotlib-inline-0.2.2 mdurl-0.1.2 narwhals-2.28.0 natsort-8.4.0 nbformat-5.11.1 nest-asyncio-1.6.0 numexpr-2.14.1 numpy-2.2.6 open3d-0.20.0 pandas-2.3.3 parso-0.8.7 pexpect-4.9.0 platformdirs-4.12.4 plotly-7.1.0 prompt_toolkit-3.0.53 ptyprocess-0.7.0 pure-eval-0.2.4 pydantic-2.13.5 pydantic-core-2.46.5 pydantic-settings-2.14.2 pygments-2.21.0 pyparsing-3.3.3 pyquaternion-0.9.9 python-dateutil-3.0.0 python-dotenv-1.2.4 referencing-0.37.0 requests-2.34.2 retrying-1.4.2 rich-15.0.0 rosbags-0.11.9 rpds-py-0.30.0 ruamel.yaml-0.19.1 scipy-1.15.3 seaborn-0.13.2 shellingham-1.5.4 stack_data-0.6.3 tqdm-4.70.1 traitlets-5.16.1 typer-0.25.1 typing-inspection-0.4.4 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 wcwidth-0.9.4 werkzeug-3.1.9 widgetsnbextension-4.0.16
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+Installed:
+  glim: 1.2.2-0jammy
+/opt/kinematic_icp_ws/install/kinematic_icp/lib/kinematic_icp/kinematic_icp_offline_node: error while loading shared libraries: libkinematic_icp_ros.so: cannot open shared object file: No such file or directory
+  kiss-slam: /usr/local/lib/python3.10/dist-packages/kiss_slam/__init__.py

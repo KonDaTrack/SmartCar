@@ -1,0 +1,471 @@
+[INFO] [launch]: All log files can be found below /home/smartcar/.ros/log/2026-10-30-09-22-19-862325-k-9525
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [kinematic_icp_offline_node-1]: process started with pid [9552]
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.909400207] [kinematic_icp.offline_node]: Started in 3D Lidar mode with topic: /lslidar_point_cloud[0m
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.923709590] [kinematic_icp.offline_node]: Resetting KISS-ICP pose:
+[kinematic_icp_offline_node-1] -0.275463  0.961312         0  -3.32604
+[kinematic_icp_offline_node-1] -0.961312 -0.275463        -0  -2.93924
+[kinematic_icp_offline_node-1]        -0         0         1         0
+[kinematic_icp_offline_node-1]         0         0         0         1
+[kinematic_icp_offline_node-1] [0m
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.923732423] [kinematic_icp.offline_node]: KISS-ICP ROS 2 odometry node initialized[0m
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.923875560] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999939 s (v=9.93074e-15)[0m
+[kinematic_icp_offline_node-1] [36m[>                                                                                                   ] 0% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.925780369] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100009 s (v=9.92927e-15)[0m
+[kinematic_icp_offline_node-1] [36m[>                                                                                                   ] 0% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.926981834] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100132 s (v=9.91707e-15)[0m
+[kinematic_icp_offline_node-1] [36m[>                                                                                                   ] 0% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.927925978] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999846 s (v=9.93166e-15)[0m
+[kinematic_icp_offline_node-1] [36m[>                                                                                                   ] 0% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.928823464] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999353 s (v=9.93657e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=>                                                                                                  ] 1% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.929338927] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100028 s (v=9.92735e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=>                                                                                                  ] 1% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.929991717] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0998809 s (v=9.94197e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=>                                                                                                  ] 1% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.930792283] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100025 s (v=9.92768e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=>                                                                                                  ] 1% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.931474668] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100039 s (v=9.92626e-15)[0m
+[kinematic_icp_offline_node-1] [36m[==>                                                                                                 ] 2% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.932497979] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100031 s (v=9.92702e-15)[0m
+[kinematic_icp_offline_node-1] [36m[==>                                                                                                 ] 2% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.932993866] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999393 s (v=9.93616e-15)[0m
+[kinematic_icp_offline_node-1] [36m[==>                                                                                                 ] 2% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.933811533] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100118 s (v=9.91842e-15)[0m
+[kinematic_icp_offline_node-1] [36m[==>                                                                                                 ] 2% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.934484010] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.099997 s (v=9.93043e-15)[0m
+[kinematic_icp_offline_node-1] [36m[==>                                                                                                 ] 2% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.935284084] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999715 s (v=9.93296e-15)[0m
+[kinematic_icp_offline_node-1] [36m[===>                                                                                                ] 3% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.935954807] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999444 s (v=9.93567e-15)[0m
+[kinematic_icp_offline_node-1] [36m[===>                                                                                                ] 3% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.936688909] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100081 s (v=9.92206e-15)[0m
+[kinematic_icp_offline_node-1] [36m[===>                                                                                                ] 3% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.937313486] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999589 s (v=9.93422e-15)[0m
+[kinematic_icp_offline_node-1] [36m[===>                                                                                                ] 3% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.938074718] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.099997 s (v=9.93043e-15)[0m
+[kinematic_icp_offline_node-1] [36m[====>                                                                                               ] 4% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.938695377] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100016 s (v=9.92858e-15)[0m
+[kinematic_icp_offline_node-1] [36m[====>                                                                                               ] 4% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.939411856] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999506 s (v=9.93505e-15)[0m
+[kinematic_icp_offline_node-1] [36m[====>                                                                                               ] 4% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.940021064] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100018 s (v=9.92832e-15)[0m
+[kinematic_icp_offline_node-1] [36m[====>                                                                                               ] 4% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.940964697] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100085 s (v=9.92175e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=====>                                                                                              ] 5% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.941587000] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999935 s (v=9.93079e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=====>                                                                                              ] 5% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.942329777] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100032 s (v=9.92693e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=====>                                                                                              ] 5% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.942926111] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100082 s (v=9.92196e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=====>                                                                                              ] 5% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.943839748] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0999632 s (v=9.93379e-15)[0m
+[kinematic_icp_offline_node-1] [36m[=====>                                                                                              ] 5% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.944460829] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100006 s (v=9.92951e-15)[0m
+[kinematic_icp_offline_node-1] [36m[======>                                                                                             ] 6% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.945331575] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100013 s (v=9.92884e-15)[0m
+[kinematic_icp_offline_node-1] [36m[======>                                                                                             ] 6% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.946165303] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.100097 s (v=9.92054e-15)[0m
+[kinematic_icp_offline_node-1] [36m[======>                                                                                             ] 6% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352139.946682068] [kinematic_icp.offline_node]: wheel delta 9.93014e-16 m in 0.0998406 s (v=9.94599e-15)[0m
+[kinematic_icp_offline_node-1] [36m[======>                                                                                             ] 6% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======>                                                                                            ] 7% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======>                                                                                            ] 7% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======>                                                                                            ] 7% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======>                                                                                            ] 7% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========>                                                                                           ] 8% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========>                                                                                           ] 8% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========>                                                                                           ] 8% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========>                                                                                           ] 8% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========>                                                                                           ] 8% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========>                                                                                          ] 9% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========>                                                                                          ] 9% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========>                                                                                          ] 9% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========>                                                                                          ] 9% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========>                                                                                         ] 10% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========>                                                                                         ] 10% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========>                                                                                         ] 10% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========>                                                                                         ] 10% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========>                                                                                        ] 11% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========>                                                                                        ] 11% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========>                                                                                        ] 11% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========>                                                                                        ] 11% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========>                                                                                        ] 11% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============>                                                                                       ] 12% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============>                                                                                       ] 12% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============>                                                                                       ] 12% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============>                                                                                       ] 12% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============>                                                                                      ] 13% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============>                                                                                      ] 13% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============>                                                                                      ] 13% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============>                                                                                      ] 13% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============>                                                                                     ] 14% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============>                                                                                     ] 14% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============>                                                                                     ] 14% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============>                                                                                     ] 14% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============>                                                                                     ] 14% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============>                                                                                    ] 15% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============>                                                                                    ] 15% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============>                                                                                    ] 15% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============>                                                                                    ] 15% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================>                                                                                   ] 16% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================>                                                                                   ] 16% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================>                                                                                   ] 16% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================>                                                                                   ] 16% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================>                                                                                  ] 17% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================>                                                                                  ] 17% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================>                                                                                  ] 17% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================>                                                                                  ] 17% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================>                                                                                  ] 17% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================>                                                                                 ] 18% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================>                                                                                 ] 18% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================>                                                                                 ] 18% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================>                                                                                 ] 18% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================>                                                                                ] 19% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================>                                                                                ] 19% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================>                                                                                ] 19% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================>                                                                                ] 19% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================>                                                                               ] 20% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================>                                                                               ] 20% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================>                                                                               ] 20% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================>                                                                               ] 20% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================>                                                                               ] 20% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================>                                                                              ] 21% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================>                                                                              ] 21% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================>                                                                              ] 21% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================>                                                                              ] 21% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================>                                                                             ] 22% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================>                                                                             ] 22% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================>                                                                             ] 22% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================>                                                                             ] 22% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================>                                                                             ] 22% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================>                                                                            ] 23% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================>                                                                            ] 23% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================>                                                                            ] 23% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================>                                                                            ] 23% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================>                                                                           ] 24% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================>                                                                           ] 24% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================>                                                                           ] 24% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================>                                                                           ] 24% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================>                                                                          ] 25% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================>                                                                          ] 25% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================>                                                                          ] 25% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================>                                                                          ] 25% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================>                                                                          ] 25% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================>                                                                         ] 26% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================>                                                                         ] 26% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================>                                                                         ] 26% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================>                                                                         ] 26% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================>                                                                        ] 27% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================>                                                                        ] 27% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================>                                                                        ] 27% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================>                                                                        ] 27% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================>                                                                       ] 28% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================>                                                                       ] 28% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================>                                                                       ] 28% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================>                                                                       ] 28% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================>                                                                       ] 28% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================>                                                                      ] 29% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================>                                                                      ] 29% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================>                                                                      ] 29% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================>                                                                      ] 29% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================>                                                                     ] 30% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================>                                                                     ] 30% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================>                                                                     ] 30% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================>                                                                     ] 30% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================>                                                                    ] 31% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================>                                                                    ] 31% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================>                                                                    ] 31% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================>                                                                    ] 31% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================>                                                                    ] 31% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================>                                                                   ] 32% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================>                                                                   ] 32% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================>                                                                   ] 32% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================>                                                                   ] 32% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================>                                                                  ] 33% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================>                                                                  ] 33% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================>                                                                  ] 33% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================>                                                                  ] 33% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================>                                                                 ] 34% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================>                                                                 ] 34% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================>                                                                 ] 34% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================>                                                                 ] 34% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================>                                                                 ] 34% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================>                                                                ] 35% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================>                                                                ] 35% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================>                                                                ] 35% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================>                                                                ] 35% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================>                                                               ] 36% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================>                                                               ] 36% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================>                                                               ] 36% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================>                                                               ] 36% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================>                                                              ] 37% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================>                                                              ] 37% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================>                                                              ] 37% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================>                                                              ] 37% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================>                                                              ] 37% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================>                                                             ] 38% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================>                                                             ] 38% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================>                                                             ] 38% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================>                                                             ] 38% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================>                                                            ] 39% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================>                                                            ] 39% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================>                                                            ] 39% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================>                                                            ] 39% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================>                                                           ] 40% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================>                                                           ] 40% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================>                                                           ] 40% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================>                                                           ] 40% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================>                                                           ] 40% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================>                                                          ] 41% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================>                                                          ] 41% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================>                                                          ] 41% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================>                                                          ] 41% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================>                                                         ] 42% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================>                                                         ] 42% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================>                                                         ] 42% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================>                                                         ] 42% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================>                                                         ] 42% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================>                                                        ] 43% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================>                                                        ] 43% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================>                                                        ] 43% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================>                                                        ] 43% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================>                                                       ] 44% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================>                                                       ] 44% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================>                                                       ] 44% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================>                                                       ] 44% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================>                                                      ] 45% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================>                                                      ] 45% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================>                                                      ] 45% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================>                                                      ] 45% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================>                                                      ] 45% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================>                                                     ] 46% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================>                                                     ] 46% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================>                                                     ] 46% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================>                                                     ] 46% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================>                                                    ] 47% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================>                                                    ] 47% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================>                                                    ] 47% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================>                                                    ] 47% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================>                                                   ] 48% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================>                                                   ] 48% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================>                                                   ] 48% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================>                                                   ] 48% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================>                                                   ] 48% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================>                                                  ] 49% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================>                                                  ] 49% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================>                                                  ] 49% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================>                                                  ] 49% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================>                                                 ] 50% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================>                                                 ] 50% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================>                                                 ] 50% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================>                                                 ] 50% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================>                                                ] 51% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================>                                                ] 51% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================>                                                ] 51% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================>                                                ] 51% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================>                                                ] 51% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================>                                               ] 52% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================>                                               ] 52% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================>                                               ] 52% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================>                                               ] 52% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================>                                              ] 53% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================>                                              ] 53% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================>                                              ] 53% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================>                                              ] 53% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================>                                             ] 54% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================>                                             ] 54% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================>                                             ] 54% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================>                                             ] 54% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================>                                             ] 54% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================>                                            ] 55% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================>                                            ] 55% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================>                                            ] 55% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================>                                            ] 55% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================>                                           ] 56% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================>                                           ] 56% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================>                                           ] 56% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================>                                           ] 56% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================>                                          ] 57% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================>                                          ] 57% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================>                                          ] 57% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================>                                          ] 57% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================>                                          ] 57% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================>                                         ] 58% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================>                                         ] 58% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================>                                         ] 58% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================>                                         ] 58% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================>                                        ] 59% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================>                                        ] 59% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================>                                        ] 59% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================>                                        ] 59% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================>                                       ] 60% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================>                                       ] 60% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================>                                       ] 60% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================>                                       ] 60% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================>                                       ] 60% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================>                                      ] 61% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================>                                      ] 61% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================>                                      ] 61% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================>                                      ] 61% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================>                                     ] 62% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================>                                     ] 62% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================>                                     ] 62% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================>                                     ] 62% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================>                                     ] 62% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================>                                    ] 63% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================>                                    ] 63% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================>                                    ] 63% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================>                                    ] 63% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================>                                   ] 64% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================>                                   ] 64% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================>                                   ] 64% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================>                                   ] 64% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================>                                  ] 65% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================>                                  ] 65% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================>                                  ] 65% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================>                                  ] 65% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================>                                  ] 65% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================>                                 ] 66% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================>                                 ] 66% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================>                                 ] 66% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================>                                 ] 66% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================>                                ] 67% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================>                                ] 67% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================>                                ] 67% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================>                                ] 67% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================>                               ] 68% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================>                               ] 68% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================>                               ] 68% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================>                               ] 68% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================>                               ] 68% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================>                              ] 69% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================>                              ] 69% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================>                              ] 69% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================>                              ] 69% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================>                             ] 70% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================>                             ] 70% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================>                             ] 70% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================>                             ] 70% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================>                            ] 71% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================>                            ] 71% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================>                            ] 71% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================>                            ] 71% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================>                            ] 71% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================>                           ] 72% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================>                           ] 72% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================>                           ] 72% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================>                           ] 72% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================>                          ] 73% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================>                          ] 73% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================>                          ] 73% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================>                          ] 73% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================>                         ] 74% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================>                         ] 74% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================>                         ] 74% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================>                         ] 74% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================>                         ] 74% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================>                        ] 75% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================>                        ] 75% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================>                        ] 75% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================>                        ] 75% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================>                       ] 76% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================>                       ] 76% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================>                       ] 76% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================>                       ] 76% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================>                      ] 77% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================>                      ] 77% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================>                      ] 77% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================>                      ] 77% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================>                      ] 77% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================>                     ] 78% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================>                     ] 78% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================>                     ] 78% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================>                     ] 78% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================>                    ] 79% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================>                    ] 79% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================>                    ] 79% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================>                    ] 79% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================>                   ] 80% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================>                   ] 80% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================>                   ] 80% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================>                   ] 80% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================>                   ] 80% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================>                  ] 81% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================>                  ] 81% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================>                  ] 81% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================>                  ] 81% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================================>                 ] 82% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================================>                 ] 82% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================================>                 ] 82% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================================>                 ] 82% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==================================================================================>                 ] 82% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================================>                ] 83% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================================>                ] 83% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================================>                ] 83% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===================================================================================>                ] 83% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================================>               ] 84% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================================>               ] 84% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================================>               ] 84% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[====================================================================================>               ] 84% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================================>              ] 85% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================================>              ] 85% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================================>              ] 85% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================================>              ] 85% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=====================================================================================>              ] 85% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================================>             ] 86% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================================>             ] 86% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================================>             ] 86% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[======================================================================================>             ] 86% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================================>            ] 87% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================================>            ] 87% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================================>            ] 87% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=======================================================================================>            ] 87% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================================>           ] 88% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================================>           ] 88% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================================>           ] 88% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================================>           ] 88% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[========================================================================================>           ] 88% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================================>          ] 89% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================================>          ] 89% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================================>          ] 89% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=========================================================================================>          ] 89% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================================>         ] 90% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================================>         ] 90% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================================>         ] 90% [00m:00s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==========================================================================================>         ] 90% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================================>        ] 91% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================================>        ] 91% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================================>        ] 91% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================================>        ] 91% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===========================================================================================>        ] 91% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================================>       ] 92% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================================>       ] 92% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================================>       ] 92% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[============================================================================================>       ] 92% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================================>      ] 93% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================================>      ] 93% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================================>      ] 93% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=============================================================================================>      ] 93% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================================>     ] 94% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================================>     ] 94% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================================>     ] 94% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================================>     ] 94% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[==============================================================================================>     ] 94% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================================>    ] 95% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================================>    ] 95% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================================>    ] 95% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[===============================================================================================>    ] 95% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================================>   ] 96% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================================>   ] 96% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================================>   ] 96% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[================================================================================================>   ] 96% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================================>  ] 97% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================================>  ] 97% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================================>  ] 97% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================================>  ] 97% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [36m[=================================================================================================>  ] 97% [00m:01s<00m:00s] [F
+[kinematic_icp_offline_node-1] [00m
+[kinematic_icp_offline_node-1] [0m[INFO] [1793352141.071642799] [kinematic_icp.offline_node]: Saving poses in TUM format in "/results/kinematic_clip_fixed/clip_000_prepared_kinematic_icp_poses_tum.txt"[0m
+[kinematic_icp_offline_node-1] [33m[WARN] [1793352141.073410282] [tf2_buffer]: Detected time source change. Clearing TF buffer.[0m
+[INFO] [kinematic_icp_offline_node-1]: process has finished cleanly [pid 9552]
