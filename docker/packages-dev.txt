@@ -18,3 +18,5 @@ ros-humble-cv-bridge
 ros-humble-image-transport-plugins
 python3-opencv
 libpcap-dev
+ros-humble-pcl-ros
+ros-humble-pcl-conversions
