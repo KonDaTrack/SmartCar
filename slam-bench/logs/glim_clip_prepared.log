@@ -1,0 +1,26 @@
+[2026-10-30 09:15:56.388] [glim] [info] config_path: /opt/ros/humble/share/glim/config
+[2026-10-30 09:15:56.388] [glim] [info] load libodometry_estimation_cpu.so
+[2026-10-30 09:15:56.389] [glim] [info] load libsub_mapping.so
+[2026-10-30 09:15:56.389] [glim] [warning] param sub_mapping/submap_target_num_points not found
+[2026-10-30 09:15:56.389] [glim] [warning] use default_value=-1
+[2026-10-30 09:15:56.389] [glim] [info] load libglobal_mapping.so
+[2026-10-30 09:15:56.389] [glim] [warning] param global_mapping/submap_voxel_resolution_max not found
+[2026-10-30 09:15:56.389] [glim] [warning] use default_value=0.5
+[2026-10-30 09:15:56.389] [glim] [warning] param global_mapping/submap_voxel_resolution_dmin not found
+[2026-10-30 09:15:56.389] [glim] [warning] use default_value=5
+[2026-10-30 09:15:56.389] [glim] [warning] param global_mapping/submap_voxel_resolution_dmax not found
+[2026-10-30 09:15:56.389] [glim] [warning] use default_value=20
+[2026-10-30 09:15:56.389] [glim] [info] load libmemory_monitor.so
+[2026-10-30 09:15:56.392] [glim] [info] topics:
+[2026-10-30 09:15:56.392] [glim] [info] - /imu/data
+[2026-10-30 09:15:56.392] [glim] [info] - /lslidar_point_cloud
+[2026-10-30 09:15:56.392] [glim] [info] - /image
+[2026-10-30 09:15:56.392] [glim] [info] bag_filenames:
+[2026-10-30 09:15:56.392] [glim] [info] - /results/clips/clip_000_prepared
+[2026-10-30 09:15:56.392] [glim] [warning] param glim_ros/playback_speed not found
+[2026-10-30 09:15:56.392] [glim] [warning] use default_value=100
+[2026-10-30 09:15:56.392] [glim] [info] opening /results/clips/clip_000_prepared
+[2026-10-30 09:15:56.392] [glim] [warning] failed to read metadata.yaml (uri=/results/clips/clip_000_prepared): Exception on parsing info file: yaml-cpp: error at line 25, column 29: bad conversion (fallback to sqlite3)
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  Exception on parsing info file: yaml-cpp: error at line 25, column 29: bad conversion
+[ros2run]: Aborted

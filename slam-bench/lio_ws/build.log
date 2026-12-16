@@ -1,0 +1,34 @@
+Starting >>> livox_ros_driver2
+Starting >>> direct_lidar_inertial_odometry
+Starting >>> ig_lio
+Finished <<< livox_ros_driver2 [12.4s]
+Starting >>> fast_lio
+Starting >>> point_lio
+--- stderr: point_lio
+CMake Error at CMakeLists.txt:54 (find_package):
+  By not providing "Findglog.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "glog", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "glog" with any of
+  the following names:
+
+    glogConfig.cmake
+    glog-config.cmake
+
+  Add the installation prefix of "glog" to CMAKE_PREFIX_PATH or set
+  "glog_DIR" to a directory containing one of the above files.  If "glog"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+---
+Failed   <<< point_lio [2.33s, exited with code 1]
+Aborted  <<< fast_lio [3.24s]
+Aborted  <<< ig_lio [19.4s]
+Aborted  <<< direct_lidar_inertial_odometry [53.8s]
+
+Summary: 1 package finished [54.0s]
+  1 package failed: point_lio
+  3 packages aborted: direct_lidar_inertial_odometry fast_lio ig_lio
+  3 packages had stderr output: fast_lio ig_lio point_lio

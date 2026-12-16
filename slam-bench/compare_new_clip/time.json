@@ -1,0 +1,16 @@
+{
+  "cmd": [
+    "bash",
+    "/ws/tools/slam_bench/env.sh",
+    "ros2",
+    "run",
+    "glim_ros",
+    "glim_rosbag",
+    "/results/clips/clip_000_prepared"
+  ],
+  "wall_s": 17.03,
+  "cpu_s": 13.69,
+  "max_rss_mb": 420.9,
+  "exit_code": 0,
+  "interrupted": true
+}

@@ -28,6 +28,29 @@ config/calibration/intrinsics/*.tar.gz
 slam_output/
 kiss_slam.yaml
 
+# Calibration / SLAM benchmark local datasets, workspaces and builds
+/calibration/bags/
+/calibration/ws/
+/calibration/ws_gril/
+/calibration/dvlc_input/
+/calibration/dvlc_preprocessed/*.ply
+/slam-bench/bags/
+/slam-bench/clips/
+/slam-bench/livo_bag/
+/slam-bench/newdata/
+/slam-bench/new_extrinsic_full/
+/slam-bench/full/
+/slam-bench/lio_src/
+/slam-bench/lio_runs/
+/slam-bench/livo_runs/
+/slam-bench/lio_ws/build/
+/slam-bench/lio_ws/install/
+/slam-bench/lio_ws/log/
+/slam-bench/lio_ws/src/
+/slam-bench/algorithm_bench/src/
+/slam-bench/algorithm_bench/results/lio_runs/
+/slam-bench/algorithm_bench/results/livo_runs/
+
 # Editors / OS
 .vscode/
 .idea/

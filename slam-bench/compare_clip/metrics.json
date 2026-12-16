@@ -1,0 +1,71 @@
+{
+  "glim": {
+    "poses": 404,
+    "duration_s": 40.30263566970825,
+    "path_length_m": 19.522894450579994,
+    "start_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_xyz": [
+      1.568,
+      19.254,
+      -0.313
+    ],
+    "loop_error_m": 19.32024326010418,
+    "z_minmax": [
+      -0.362,
+      0.028
+    ],
+    "max_speed_mps": 1.6993877507731485,
+    "p95_step_m": 0.09410719170195933,
+    "file": "/results/compare_clip/glim_tum.txt"
+  },
+  "kiss": {
+    "poses": 435,
+    "duration_s": 43.40269994735718,
+    "path_length_m": 21.60941567893843,
+    "start_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_xyz": [
+      1.679,
+      20.58,
+      -0.172
+    ],
+    "loop_error_m": 20.648978335259105,
+    "z_minmax": [
+      -0.211,
+      0.003
+    ],
+    "max_speed_mps": 1.4038350184087816,
+    "p95_step_m": 0.11730064265066598,
+    "file": "/results/compare_clip/kiss_tum.txt"
+  },
+  "kinematic": {
+    "poses": 425,
+    "duration_s": 42.402642011642456,
+    "path_length_m": 11.043149377384497,
+    "start_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_xyz": [
+      -3.203,
+      -10.555,
+      0.0
+    ],
+    "loop_error_m": 11.030354275149824,
+    "z_minmax": [
+      0.0,
+      0.0
+    ],
+    "max_speed_mps": 0.728795261050216,
+    "p95_step_m": 0.06503692973969478,
+    "file": "/results/compare_clip/kinematic_tum.txt"
+  }
+}

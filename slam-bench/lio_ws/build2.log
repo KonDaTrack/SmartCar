@@ -1,0 +1,274 @@
+Starting >>> livox_ros_driver2
+Finished <<< livox_ros_driver2 [0.30s]
+
+Summary: 1 package finished [0.43s]
+Starting >>> fast_lio
+--- stderr: fast_lio
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/date_time/microsec_time_clock.hpp:18,
+                 from /usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31,
+                 from /usr/include/boost/interprocess/detail/os_thread_functions.hpp:36,
+                 from /usr/include/boost/interprocess/sync/file_lock.hpp:26,
+                 from /usr/include/pcl-1.12/pcl/io/pcd_io.h:46,
+                 from /opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73,
+                 from /lio_ws/src/fast_lio/src/IMU_Processing.hpp:18,
+                 from /lio_ws/src/fast_lio/src/laserMapping.cpp:47:
+/usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+   36 | BOOST_PRAGMA_MESSAGE(
+      | ^~~~~~~~~~~~~~~~~~~~
+---
+[Processing: fast_lio]
+Finished <<< fast_lio [39.3s]
+
+Summary: 1 package finished [39.4s]
+  1 package had stderr output: fast_lio
+Starting >>> point_lio
+--- stderr: point_lio
+CMake Error at /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package):
+  Could not find a package configuration file provided by "gflags" (requested
+  version 2.2.2) with any of the following names:
+
+    gflagsConfig.cmake
+    gflags-config.cmake
+
+  Add the installation prefix of "gflags" to CMAKE_PREFIX_PATH or set
+  "gflags_DIR" to a directory containing one of the above files.  If "gflags"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+Call Stack (most recent call first):
+  /usr/lib/x86_64-linux-gnu/cmake/glog/glog-config.cmake:33 (find_dependency)
+  CMakeLists.txt:54 (find_package)
+
+
+---
+Failed   <<< point_lio [1.01s, exited with code 1]
+
+Summary: 0 packages finished [1.14s]
+  1 package failed: point_lio
+  1 package had stderr output: point_lio
+Starting >>> direct_lidar_inertial_odometry
+Finished <<< direct_lidar_inertial_odometry [0.67s]
+
+Summary: 1 package finished [0.78s]
+Starting >>> ig_lio
+--- stderr: ig_lio
+In file included from /lio_ws/src/ig_lio/include/ig_lio/timer.h:4,
+                 from /lio_ws/src/ig_lio/src/timer.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from /lio_ws/src/ig_lio/include/ig_lio/faster_voxel_grid.h:10,
+                 from /lio_ws/src/ig_lio/src/faster_voxel_grid.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:146: CMakeFiles/ig_lio_node.dir/src/timer.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:160: CMakeFiles/ig_lio_keyframe_node.dir/src/faster_voxel_grid.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from /lio_ws/src/ig_lio/include/ig_lio/timer.h:4,
+                 from /lio_ws/src/ig_lio/src/timer.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from /lio_ws/src/ig_lio/include/ig_lio/faster_voxel_grid.h:10,
+                 from /lio_ws/src/ig_lio/src/faster_voxel_grid.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:146: CMakeFiles/ig_lio_keyframe_node.dir/src/timer.cpp.o] Error 1
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:160: CMakeFiles/ig_lio_node.dir/src/faster_voxel_grid.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/lio.h:16,
+                 from /lio_ws/src/ig_lio/src/lio.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:104: CMakeFiles/ig_lio_node.dir/src/lio.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/lio.h:16,
+                 from /lio_ws/src/ig_lio/src/lio.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:104: CMakeFiles/ig_lio_keyframe_node.dir/src/lio.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/voxel_map.h:21,
+                 from /lio_ws/src/ig_lio/src/voxel_map.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from /lio_ws/src/ig_lio/include/ig_lio/voxel_map.h:21,
+                 from /lio_ws/src/ig_lio/src/voxel_map.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:118: CMakeFiles/ig_lio_keyframe_node.dir/src/voxel_map.cpp.o] Error 1
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:118: CMakeFiles/ig_lio_node.dir/src/voxel_map.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/lio.h:16,
+                 from /lio_ws/src/ig_lio/src/ig_lio_node.cpp:21:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:76: CMakeFiles/ig_lio_node.dir/src/ig_lio_node.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/lio.h:16,
+                 from /lio_ws/src/ig_lio/src/keyframe.cpp:21:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:76: CMakeFiles/ig_lio_keyframe_node.dir/src/keyframe.cpp.o] Error 1
+In file included from /lio_ws/src/ig_lio/include/ig_lio/pointcloud_preprocess.h:17,
+                 from /lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from /lio_ws/src/ig_lio/include/ig_lio/pointcloud_preprocess.h:17,
+                 from /lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:1:
+/usr/include/glog/logging.h:86:10: fatal error: gflags/gflags.h: No such file or directory
+   86 | #include <gflags/gflags.h>
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ig_lio_keyframe_node.dir/build.make:90: CMakeFiles/ig_lio_keyframe_node.dir/src/pointcloud_preprocess.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/ig_lio_keyframe_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/ig_lio_node.dir/build.make:90: CMakeFiles/ig_lio_node.dir/src/pointcloud_preprocess.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/ig_lio_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
+---
+Failed   <<< ig_lio [1.31s, exited with code 2]
+
+Summary: 0 packages finished [1.44s]
+  1 package failed: ig_lio
+  1 package had stderr output: ig_lio
+Starting >>> livox_ros_driver2
+Finished <<< livox_ros_driver2 [0.27s]
+
+Summary: 1 package finished [0.40s]
+Starting >>> fast_lio
+Finished <<< fast_lio [0.28s]
+
+Summary: 1 package finished [0.39s]
+Starting >>> point_lio
+--- stderr: point_lio
+CMake Error at /usr/lib/x86_64-linux-gnu/cmake/gflags/gflags-nonamespace-targets.cmake:115 (message):
+  The imported target "gflags_nothreads_shared" references the file
+
+     "/usr/lib/x86_64-linux-gnu/libgflags_nothreads.so.2.2.2"
+
+  but this file does not exist.  Possible reasons include:
+
+  * The file was deleted, renamed, or moved to another location.
+
+  * An install or uninstall procedure did not complete successfully.
+
+  * The installation package was faulty and contained
+
+     "/usr/lib/x86_64-linux-gnu/cmake/gflags/gflags-nonamespace-targets.cmake"
+
+  but not all the files it references.
+
+Call Stack (most recent call first):
+  /usr/lib/x86_64-linux-gnu/cmake/gflags/gflags-config.cmake:17 (include)
+  /usr/share/cmake-3.22/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /usr/lib/x86_64-linux-gnu/cmake/glog/glog-config.cmake:33 (find_dependency)
+  CMakeLists.txt:54 (find_package)
+
+
+---
+Failed   <<< point_lio [1.01s, exited with code 1]
+
+Summary: 0 packages finished [1.14s]
+  1 package failed: point_lio
+  1 package had stderr output: point_lio
+Starting >>> direct_lidar_inertial_odometry
+Finished <<< direct_lidar_inertial_odometry [0.28s]
+
+Summary: 1 package finished [0.39s]
+Starting >>> ig_lio
+--- stderr: ig_lio
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp: In member function ‘void PointCloudPreprocess::ProcessVelodyne(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr, pcl::PointCloud<pcl::PointXYZINormal>::Ptr&)’:
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:44:12: warning: variable ‘yaw_end’ set but not used [-Wunused-but-set-variable]
+   44 |     double yaw_end = yaw_first;
+      |            ^~~~~~~
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp: In member function ‘void PointCloudPreprocess::ProcessHesai(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr, pcl::PointCloud<pcl::PointXYZINormal>::Ptr&)’:
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:155:12: warning: variable ‘yaw_end’ set but not used [-Wunused-but-set-variable]
+  155 |     double yaw_end = yaw_first;
+      |            ^~~~~~~
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp: In member function ‘void PointCloudPreprocess::ProcessVelodyne(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr, pcl::PointCloud<pcl::PointXYZINormal>::Ptr&)’:
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:44:12: warning: variable ‘yaw_end’ set but not used [-Wunused-but-set-variable]
+   44 |     double yaw_end = yaw_first;
+      |            ^~~~~~~
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp: In member function ‘void PointCloudPreprocess::ProcessHesai(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr, pcl::PointCloud<pcl::PointXYZINormal>::Ptr&)’:
+/lio_ws/src/ig_lio/src/pointcloud_preprocess.cpp:155:12: warning: variable ‘yaw_end’ set but not used [-Wunused-but-set-variable]
+  155 |     double yaw_end = yaw_first;
+      |            ^~~~~~~
+/lio_ws/src/ig_lio/src/lio.cpp: In member function ‘bool LIO::GNStep(const SensorMeasurement&, Eigen::Matrix<double, 15, 15>&, Eigen::Matrix<double, 15, 1>&, double, Eigen::Matrix<double, 15, 1>&)’:
+/lio_ws/src/ig_lio/src/lio.cpp:284:43: warning: unused parameter ‘sensor_measurement’ [-Wunused-parameter]
+  284 | bool LIO::GNStep(const SensorMeasurement& sensor_measurement,
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/lio_ws/src/ig_lio/src/lio.cpp:287:31: warning: unused parameter ‘y0’ [-Wunused-parameter]
+  287 |                  const double y0,
+      |                  ~~~~~~~~~~~~~^~
+/lio_ws/src/ig_lio/src/lio.cpp: In member function ‘bool LIO::GNStep(const SensorMeasurement&, Eigen::Matrix<double, 15, 15>&, Eigen::Matrix<double, 15, 1>&, double, Eigen::Matrix<double, 15, 1>&)’:
+/lio_ws/src/ig_lio/src/lio.cpp:284:43: warning: unused parameter ‘sensor_measurement’ [-Wunused-parameter]
+  284 | bool LIO::GNStep(const SensorMeasurement& sensor_measurement,
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/lio_ws/src/ig_lio/src/lio.cpp:287:31: warning: unused parameter ‘y0’ [-Wunused-parameter]
+  287 |                  const double y0,
+      |                  ~~~~~~~~~~~~~^~
+/lio_ws/src/ig_lio/src/lio.cpp: In member function ‘bool LIO::ErrorStateUpdate(double, const Vector3d&, const Vector3d&, const Vector3d&, const Vector3d&)’:
+/lio_ws/src/ig_lio/src/lio.cpp:816:19: warning: variable ‘w_x’ set but not used [-Wunused-but-set-variable]
+  816 |   Eigen::Matrix3d w_x = Sophus::SO3d::hat(w).matrix();
+      |                   ^~~
+/lio_ws/src/ig_lio/src/ig_lio_node.cpp: In member function ‘void IG_LIO_NODE::publishToRos(Eigen::Matrix4d&, Eigen::Quaterniond&, rclcpp::Time&)’:
+/lio_ws/src/ig_lio/src/ig_lio_node.cpp:843:38: warning: unused parameter ‘result_pose’ [-Wunused-parameter]
+  843 |   void publishToRos(Eigen::Matrix4d& result_pose, Eigen::Quaterniond& temp_q, rclcpp::Time& current_time_stamp){
+      |                     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+/lio_ws/src/ig_lio/src/ig_lio_node.cpp:843:71: warning: unused parameter ‘temp_q’ [-Wunused-parameter]
+  843 |   void publishToRos(Eigen::Matrix4d& result_pose, Eigen::Quaterniond& temp_q, rclcpp::Time& current_time_stamp){
+      |                                                   ~~~~~~~~~~~~~~~~~~~~^~~~~~
+/lio_ws/src/ig_lio/src/lio.cpp: In member function ‘bool LIO::ErrorStateUpdate(double, const Vector3d&, const Vector3d&, const Vector3d&, const Vector3d&)’:
+/lio_ws/src/ig_lio/src/lio.cpp:816:19: warning: variable ‘w_x’ set but not used [-Wunused-but-set-variable]
+  816 |   Eigen::Matrix3d w_x = Sophus::SO3d::hat(w).matrix();
+      |                   ^~~
+---
+[Processing: ig_lio]
+Finished <<< ig_lio [39.6s]
+
+Summary: 1 package finished [39.7s]
+  1 package had stderr output: ig_lio
+Starting >>> livox_ros_driver2
+Finished <<< livox_ros_driver2 [0.28s]
+
+Summary: 1 package finished [0.42s]
+Starting >>> fast_lio
+Finished <<< fast_lio [0.27s]
+
+Summary: 1 package finished [0.38s]
+Starting >>> point_lio
+[Processing: point_lio]
+Finished <<< point_lio [33.9s]
+
+Summary: 1 package finished [34.0s]
+Starting >>> direct_lidar_inertial_odometry
+Finished <<< direct_lidar_inertial_odometry [0.28s]
+
+Summary: 1 package finished [0.40s]
+Starting >>> ig_lio
+Finished <<< ig_lio [0.13s]
+
+Summary: 1 package finished [0.25s]

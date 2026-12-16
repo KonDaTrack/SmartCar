@@ -1,0 +1,48 @@
+{
+  "old": {
+    "poses": 6337,
+    "duration_s": 633.6390881538391,
+    "path_length_m": 685.172081926695,
+    "start_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_xyz": [
+      -2.699,
+      -17.81,
+      -13.252
+    ],
+    "loop_error_m": 22.362853189672805,
+    "z_minmax": [
+      -14.294,
+      14.562
+    ],
+    "max_speed_mps": 5.916103753280235,
+    "p95_step_m": 0.1355179104602391,
+    "file": "/results/full/glim/traj_lidar.txt"
+  },
+  "new": {
+    "poses": 6337,
+    "duration_s": 633.6390881538391,
+    "path_length_m": 693.4778626058611,
+    "start_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_xyz": [
+      -3.734,
+      -14.98,
+      -12.893
+    ],
+    "loop_error_m": 20.1139128645104,
+    "z_minmax": [
+      -12.893,
+      2.919
+    ],
+    "max_speed_mps": 6.0404511625068755,
+    "p95_step_m": 0.13530056652203634,
+    "file": "/results/new_extrinsic_full/dump/traj_lidar.txt"
+  }
+}

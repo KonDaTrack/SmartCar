@@ -1,0 +1,28 @@
+[2026-10-30 09:07:57.427] [glim] [info] config_path: /opt/ros/humble/share/glim/config
+[2026-10-30 09:07:57.428] [glim] [info] load libodometry_estimation_cpu.so
+[2026-10-30 09:07:57.428] [glim] [info] load libsub_mapping.so
+[2026-10-30 09:07:57.428] [glim] [warning] param sub_mapping/submap_target_num_points not found
+[2026-10-30 09:07:57.428] [glim] [warning] use default_value=-1
+[2026-10-30 09:07:57.429] [glim] [info] load libglobal_mapping.so
+[2026-10-30 09:07:57.429] [glim] [warning] param global_mapping/submap_voxel_resolution_max not found
+[2026-10-30 09:07:57.429] [glim] [warning] use default_value=0.5
+[2026-10-30 09:07:57.429] [glim] [warning] param global_mapping/submap_voxel_resolution_dmin not found
+[2026-10-30 09:07:57.429] [glim] [warning] use default_value=5
+[2026-10-30 09:07:57.429] [glim] [warning] param global_mapping/submap_voxel_resolution_dmax not found
+[2026-10-30 09:07:57.429] [glim] [warning] use default_value=20
+[2026-10-30 09:07:57.429] [glim] [info] load libmemory_monitor.so
+[2026-10-30 09:07:57.434] [glim] [info] topics:
+[2026-10-30 09:07:57.434] [glim] [info] - /imu/data
+[2026-10-30 09:07:57.434] [glim] [info] - /lslidar_point_cloud
+[2026-10-30 09:07:57.434] [glim] [info] - /image
+[2026-10-30 09:07:57.434] [glim] [info] bag_filenames:
+[2026-10-30 09:07:57.434] [glim] [info] - /results/clips/clip_000
+[2026-10-30 09:07:57.434] [glim] [warning] param glim_ros/playback_speed not found
+[2026-10-30 09:07:57.434] [glim] [warning] use default_value=100
+[2026-10-30 09:07:57.434] [glim] [info] opening /results/clips/clip_000
+[2026-10-30 09:07:57.435] [glim] [info] detected storage_id=mcap from metadata.yaml
+[ERROR] [1793351277.437220605] [rosbag2_storage]: Could not open '/results/clips/clip_000/clip_000_0.mcap.zstd' with 'mcap'. Error: invalid magic bytes in Header: 0x28B52FFD00589C96
+[ERROR] [1793351277.437280337] [rosbag2_storage]: Could not load/open plugin with storage id 'mcap'
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  No storage could be initialized. Abort
+[ros2run]: Aborted

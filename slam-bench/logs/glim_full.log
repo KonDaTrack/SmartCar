@@ -1,0 +1,968 @@
+[2026-10-30 09:27:56.828] [glim] [info] config_path: /opt/ros/humble/share/glim/config
+[2026-10-30 09:27:56.828] [glim] [info] load libodometry_estimation_cpu.so
+[2026-10-30 09:27:56.829] [glim] [info] load libsub_mapping.so
+[2026-10-30 09:27:56.829] [glim] [warning] param sub_mapping/submap_target_num_points not found
+[2026-10-30 09:27:56.829] [glim] [warning] use default_value=-1
+[2026-10-30 09:27:56.829] [glim] [info] load libglobal_mapping.so
+[2026-10-30 09:27:56.830] [glim] [warning] param global_mapping/submap_voxel_resolution_max not found
+[2026-10-30 09:27:56.830] [glim] [warning] use default_value=0.5
+[2026-10-30 09:27:56.830] [glim] [warning] param global_mapping/submap_voxel_resolution_dmin not found
+[2026-10-30 09:27:56.830] [glim] [warning] use default_value=5
+[2026-10-30 09:27:56.830] [glim] [warning] param global_mapping/submap_voxel_resolution_dmax not found
+[2026-10-30 09:27:56.830] [glim] [warning] use default_value=20
+[2026-10-30 09:27:56.830] [glim] [info] load libmemory_monitor.so
+[2026-10-30 09:27:56.833] [glim] [info] topics:
+[2026-10-30 09:27:56.833] [glim] [info] - /imu/data
+[2026-10-30 09:27:56.833] [glim] [info] - /lslidar_point_cloud
+[2026-10-30 09:27:56.833] [glim] [info] - /image
+[2026-10-30 09:27:56.833] [glim] [info] bag_filenames:
+[2026-10-30 09:27:56.833] [glim] [info] - /results/bags/20261030_080720_prepared
+[2026-10-30 09:27:56.833] [glim] [warning] param glim_ros/playback_speed not found
+[2026-10-30 09:27:56.833] [glim] [warning] use default_value=100
+[2026-10-30 09:27:56.833] [glim] [info] opening /results/bags/20261030_080720_prepared
+[2026-10-30 09:27:56.833] [glim] [info] detected storage_id=mcap from metadata.yaml
+[2026-10-30 09:27:57.284] [odom] [info] estimate initial IMU state
+Initial error: 1315.98, values: 93
+iter      cost      cost_change    lambda  success iter_time
+   0     0.214286      1.3e+03      1e-05      1    0.00048
+   1        0.043         0.17      1e-06      1    0.00044
+   2        0.043      1.4e-10      1e-07      1    0.00042
+[2026-10-30 09:27:57.287] [odom] [info] initial IMU state estimation result
+[2026-10-30 09:27:57.287] [odom] [info] T_world_imu=se3(-0.000168,-0.001019,0.000084,0.999988,0.000047,0.004322,0.002172)
+[2026-10-30 09:27:57.287] [odom] [info] v_world_imu=vec(0.001391,-0.001470,-0.007942)
+[2026-10-30 09:27:57.287] [odom] [info] imu_bias=vec(-0.000073,0.000119,0.000293,0.000014,0.000075,0.000082)
+[2026-10-30 09:28:00.263] [global] [warning] previous submap has only a small overlap with the current submap (0.19517670081731323)
+[2026-10-30 09:28:00.263] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:00.788] [global] [warning] previous submap has only a small overlap with the current submap (0.1919610855094726)
+[2026-10-30 09:28:00.788] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:01.228] [global] [warning] previous submap has only a small overlap with the current submap (0.22429228768630588)
+[2026-10-30 09:28:01.228] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:01.770] [global] [warning] previous submap has only a small overlap with the current submap (0.20258693911228676)
+[2026-10-30 09:28:01.770] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:02.175] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:02.175] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:02.175] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:02.175] [odom] [warning] num_validations=320
+[2026-10-30 09:28:02.175] [odom] [warning] No-IMU errors rot=0.220 +- 0.158 deg, trans=0.012 +- 0.006 m, vel=0.032 +- 0.015 m/s
+[2026-10-30 09:28:02.175] [odom] [warning] IMU errors rot=0.117 +- 0.073 deg, trans=0.012 +- 0.007 m, vel=0.027 +- 0.015 m/s
+[2026-10-30 09:28:02.175] [odom] [warning] IMU better ratios rot=0.78, trans=0.38, vel=0.69
+[2026-10-30 09:28:02.337] [global] [warning] previous submap has only a small overlap with the current submap (0.19293159384275557)
+[2026-10-30 09:28:02.337] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:03.082] [global] [warning] previous submap has only a small overlap with the current submap (0.178486505037629)
+[2026-10-30 09:28:03.082] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:03.148] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:03.148] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:03.148] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:03.148] [odom] [warning] num_validations=384
+[2026-10-30 09:28:03.148] [odom] [warning] No-IMU errors rot=0.241 +- 0.196 deg, trans=0.012 +- 0.006 m, vel=0.033 +- 0.015 m/s
+[2026-10-30 09:28:03.148] [odom] [warning] IMU errors rot=0.115 +- 0.073 deg, trans=0.012 +- 0.007 m, vel=0.027 +- 0.015 m/s
+[2026-10-30 09:28:03.148] [odom] [warning] IMU better ratios rot=0.80, trans=0.34, vel=0.66
+[2026-10-30 09:28:03.842] [global] [warning] previous submap has only a small overlap with the current submap (0.2225879912516065)
+[2026-10-30 09:28:03.842] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:04.090] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:04.090] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:04.090] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:04.090] [odom] [warning] num_validations=448
+[2026-10-30 09:28:04.090] [odom] [warning] No-IMU errors rot=0.311 +- 0.257 deg, trans=0.012 +- 0.006 m, vel=0.034 +- 0.017 m/s
+[2026-10-30 09:28:04.090] [odom] [warning] IMU errors rot=0.115 +- 0.072 deg, trans=0.013 +- 0.007 m, vel=0.028 +- 0.015 m/s
+[2026-10-30 09:28:04.090] [odom] [warning] IMU better ratios rot=0.83, trans=0.34, vel=0.66
+[2026-10-30 09:28:04.324] [global] [warning] previous submap has only a small overlap with the current submap (0.19195548858235773)
+[2026-10-30 09:28:04.324] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:04.678] [global] [warning] previous submap has only a small overlap with the current submap (0.1658793032439373)
+[2026-10-30 09:28:04.678] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:05.081] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:05.081] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:05.081] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:05.081] [odom] [warning] num_validations=512
+[2026-10-30 09:28:05.081] [odom] [warning] No-IMU errors rot=0.361 +- 0.284 deg, trans=0.012 +- 0.006 m, vel=0.035 +- 0.017 m/s
+[2026-10-30 09:28:05.081] [odom] [warning] IMU errors rot=0.110 +- 0.071 deg, trans=0.012 +- 0.006 m, vel=0.026 +- 0.015 m/s
+[2026-10-30 09:28:05.081] [odom] [warning] IMU better ratios rot=0.85, trans=0.34, vel=0.69
+[2026-10-30 09:28:05.874] [global] [warning] previous submap has only a small overlap with the current submap (0.23236401466362827)
+[2026-10-30 09:28:05.874] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:06.174] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:06.175] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:06.175] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:06.175] [odom] [warning] num_validations=576
+[2026-10-30 09:28:06.175] [odom] [warning] No-IMU errors rot=0.343 +- 0.275 deg, trans=0.011 +- 0.006 m, vel=0.035 +- 0.017 m/s
+[2026-10-30 09:28:06.175] [odom] [warning] IMU errors rot=0.105 +- 0.069 deg, trans=0.012 +- 0.006 m, vel=0.026 +- 0.014 m/s
+[2026-10-30 09:28:06.175] [odom] [warning] IMU better ratios rot=0.86, trans=0.34, vel=0.70
+[2026-10-30 09:28:06.835] [global] [warning] previous submap has only a small overlap with the current submap (0.22306134983280634)
+[2026-10-30 09:28:06.835] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:06.865] [glim] [info] playback speed: 6.396x
+[2026-10-30 09:28:07.245] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:07.245] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:07.245] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:07.245] [odom] [warning] num_validations=640
+[2026-10-30 09:28:07.245] [odom] [warning] No-IMU errors rot=0.323 +- 0.269 deg, trans=0.011 +- 0.006 m, vel=0.036 +- 0.017 m/s
+[2026-10-30 09:28:07.245] [odom] [warning] IMU errors rot=0.101 +- 0.067 deg, trans=0.012 +- 0.006 m, vel=0.026 +- 0.014 m/s
+[2026-10-30 09:28:07.245] [odom] [warning] IMU better ratios rot=0.87, trans=0.34, vel=0.72
+[2026-10-30 09:28:07.685] [global] [warning] previous submap has only a small overlap with the current submap (0.22366361586417297)
+[2026-10-30 09:28:07.685] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:08.279] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:08.279] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:08.279] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:08.279] [odom] [warning] num_validations=704
+[2026-10-30 09:28:08.279] [odom] [warning] No-IMU errors rot=0.305 +- 0.263 deg, trans=0.012 +- 0.006 m, vel=0.036 +- 0.017 m/s
+[2026-10-30 09:28:08.279] [odom] [warning] IMU errors rot=0.097 +- 0.066 deg, trans=0.012 +- 0.006 m, vel=0.026 +- 0.013 m/s
+[2026-10-30 09:28:08.279] [odom] [warning] IMU better ratios rot=0.87, trans=0.33, vel=0.71
+[2026-10-30 09:28:08.731] [global] [warning] previous submap has only a small overlap with the current submap (0.22699288822842587)
+[2026-10-30 09:28:08.731] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:09.265] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:09.265] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:09.265] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:09.265] [odom] [warning] num_validations=768
+[2026-10-30 09:28:09.265] [odom] [warning] No-IMU errors rot=0.294 +- 0.257 deg, trans=0.012 +- 0.006 m, vel=0.036 +- 0.017 m/s
+[2026-10-30 09:28:09.265] [odom] [warning] IMU errors rot=0.094 +- 0.065 deg, trans=0.013 +- 0.006 m, vel=0.027 +- 0.014 m/s
+[2026-10-30 09:28:09.265] [odom] [warning] IMU better ratios rot=0.88, trans=0.30, vel=0.69
+[2026-10-30 09:28:09.671] [global] [warning] previous submap has only a small overlap with the current submap (0.2433107948117551)
+[2026-10-30 09:28:09.671] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:10.257] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:10.257] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:10.257] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:10.257] [odom] [warning] num_validations=832
+[2026-10-30 09:28:10.257] [odom] [warning] No-IMU errors rot=0.282 +- 0.251 deg, trans=0.013 +- 0.006 m, vel=0.036 +- 0.017 m/s
+[2026-10-30 09:28:10.257] [odom] [warning] IMU errors rot=0.092 +- 0.064 deg, trans=0.014 +- 0.007 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:10.257] [odom] [warning] IMU better ratios rot=0.88, trans=0.29, vel=0.66
+[2026-10-30 09:28:10.415] [global] [warning] previous submap has only a small overlap with the current submap (0.20396460526966237)
+[2026-10-30 09:28:10.415] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:11.291] [global] [warning] previous submap has only a small overlap with the current submap (0.19847376255267407)
+[2026-10-30 09:28:11.291] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:11.368] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:11.368] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:11.368] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:11.368] [odom] [warning] num_validations=896
+[2026-10-30 09:28:11.368] [odom] [warning] No-IMU errors rot=0.293 +- 0.255 deg, trans=0.013 +- 0.006 m, vel=0.037 +- 0.017 m/s
+[2026-10-30 09:28:11.368] [odom] [warning] IMU errors rot=0.092 +- 0.062 deg, trans=0.014 +- 0.007 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:11.368] [odom] [warning] IMU better ratios rot=0.88, trans=0.27, vel=0.66
+[2026-10-30 09:28:11.866] [glim] [info] playback speed: 6.120x
+[2026-10-30 09:28:11.919] [global] [warning] previous submap has only a small overlap with the current submap (0.19628766950147158)
+[2026-10-30 09:28:11.919] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:12.553] [global] [warning] previous submap has only a small overlap with the current submap (0.1845172327761343)
+[2026-10-30 09:28:12.553] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:12.558] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:12.558] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:12.558] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:12.558] [odom] [warning] num_validations=960
+[2026-10-30 09:28:12.558] [odom] [warning] No-IMU errors rot=0.319 +- 0.275 deg, trans=0.013 +- 0.006 m, vel=0.038 +- 0.018 m/s
+[2026-10-30 09:28:12.558] [odom] [warning] IMU errors rot=0.095 +- 0.063 deg, trans=0.014 +- 0.007 m, vel=0.030 +- 0.014 m/s
+[2026-10-30 09:28:12.558] [odom] [warning] IMU better ratios rot=0.89, trans=0.27, vel=0.66
+[2026-10-30 09:28:12.987] [global] [warning] previous submap has only a small overlap with the current submap (0.19205813651699974)
+[2026-10-30 09:28:12.987] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:13.479] [global] [warning] previous submap has only a small overlap with the current submap (0.21370961008599818)
+[2026-10-30 09:28:13.479] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:13.593] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:13.593] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:13.593] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:13.593] [odom] [warning] num_validations=1024
+[2026-10-30 09:28:13.593] [odom] [warning] No-IMU errors rot=0.328 +- 0.278 deg, trans=0.013 +- 0.006 m, vel=0.038 +- 0.018 m/s
+[2026-10-30 09:28:13.593] [odom] [warning] IMU errors rot=0.095 +- 0.063 deg, trans=0.014 +- 0.007 m, vel=0.030 +- 0.014 m/s
+[2026-10-30 09:28:13.593] [odom] [warning] IMU better ratios rot=0.89, trans=0.27, vel=0.66
+[2026-10-30 09:28:13.915] [global] [warning] previous submap has only a small overlap with the current submap (0.23810887739209824)
+[2026-10-30 09:28:13.915] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:14.336] [global] [warning] previous submap has only a small overlap with the current submap (0.2330968442273397)
+[2026-10-30 09:28:14.336] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:14.581] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:14.581] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:14.581] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:14.581] [odom] [warning] num_validations=1088
+[2026-10-30 09:28:14.581] [odom] [warning] No-IMU errors rot=0.322 +- 0.273 deg, trans=0.013 +- 0.006 m, vel=0.038 +- 0.018 m/s
+[2026-10-30 09:28:14.581] [odom] [warning] IMU errors rot=0.096 +- 0.062 deg, trans=0.014 +- 0.007 m, vel=0.030 +- 0.014 m/s
+[2026-10-30 09:28:14.581] [odom] [warning] IMU better ratios rot=0.89, trans=0.27, vel=0.66
+[2026-10-30 09:28:15.405] [global] [warning] previous submap has only a small overlap with the current submap (0.22037051001684135)
+[2026-10-30 09:28:15.405] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:15.544] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:15.544] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:15.544] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:15.544] [odom] [warning] num_validations=1152
+[2026-10-30 09:28:15.544] [odom] [warning] No-IMU errors rot=0.316 +- 0.269 deg, trans=0.013 +- 0.006 m, vel=0.039 +- 0.019 m/s
+[2026-10-30 09:28:15.544] [odom] [warning] IMU errors rot=0.097 +- 0.063 deg, trans=0.014 +- 0.007 m, vel=0.030 +- 0.014 m/s
+[2026-10-30 09:28:15.544] [odom] [warning] IMU better ratios rot=0.89, trans=0.28, vel=0.67
+[2026-10-30 09:28:16.158] [global] [warning] previous submap has only a small overlap with the current submap (0.19802280112353363)
+[2026-10-30 09:28:16.158] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:16.506] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:16.506] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:16.506] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:16.506] [odom] [warning] num_validations=1216
+[2026-10-30 09:28:16.506] [odom] [warning] No-IMU errors rot=0.310 +- 0.264 deg, trans=0.013 +- 0.006 m, vel=0.039 +- 0.019 m/s
+[2026-10-30 09:28:16.506] [odom] [warning] IMU errors rot=0.097 +- 0.064 deg, trans=0.014 +- 0.006 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:16.506] [odom] [warning] IMU better ratios rot=0.89, trans=0.28, vel=0.68
+[2026-10-30 09:28:16.873] [glim] [info] playback speed: 6.330x
+[2026-10-30 09:28:17.034] [global] [warning] previous submap has only a small overlap with the current submap (0.21441418619379354)
+[2026-10-30 09:28:17.034] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:17.567] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:17.567] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:17.567] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:17.567] [odom] [warning] num_validations=1280
+[2026-10-30 09:28:17.567] [odom] [warning] No-IMU errors rot=0.300 +- 0.261 deg, trans=0.013 +- 0.006 m, vel=0.040 +- 0.019 m/s
+[2026-10-30 09:28:17.567] [odom] [warning] IMU errors rot=0.096 +- 0.063 deg, trans=0.014 +- 0.006 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:17.567] [odom] [warning] IMU better ratios rot=0.89, trans=0.29, vel=0.69
+[2026-10-30 09:28:18.013] [global] [warning] previous submap has only a small overlap with the current submap (0.2156404746332804)
+[2026-10-30 09:28:18.013] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:18.628] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:18.628] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:18.628] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:18.628] [odom] [warning] num_validations=1344
+[2026-10-30 09:28:18.628] [odom] [warning] No-IMU errors rot=0.295 +- 0.256 deg, trans=0.013 +- 0.006 m, vel=0.040 +- 0.019 m/s
+[2026-10-30 09:28:18.628] [odom] [warning] IMU errors rot=0.095 +- 0.062 deg, trans=0.014 +- 0.006 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:18.628] [odom] [warning] IMU better ratios rot=0.89, trans=0.29, vel=0.70
+[2026-10-30 09:28:19.688] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:19.688] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:19.688] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:19.688] [odom] [warning] num_validations=1408
+[2026-10-30 09:28:19.688] [odom] [warning] No-IMU errors rot=0.295 +- 0.254 deg, trans=0.013 +- 0.006 m, vel=0.041 +- 0.019 m/s
+[2026-10-30 09:28:19.688] [odom] [warning] IMU errors rot=0.095 +- 0.062 deg, trans=0.014 +- 0.006 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:19.688] [odom] [warning] IMU better ratios rot=0.89, trans=0.30, vel=0.71
+[2026-10-30 09:28:20.663] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:20.663] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:20.663] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:20.663] [odom] [warning] num_validations=1472
+[2026-10-30 09:28:20.663] [odom] [warning] No-IMU errors rot=0.290 +- 0.251 deg, trans=0.013 +- 0.006 m, vel=0.041 +- 0.019 m/s
+[2026-10-30 09:28:20.663] [odom] [warning] IMU errors rot=0.095 +- 0.062 deg, trans=0.014 +- 0.006 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:20.663] [odom] [warning] IMU better ratios rot=0.89, trans=0.30, vel=0.72
+[2026-10-30 09:28:21.643] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:21.643] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:21.643] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:21.643] [odom] [warning] num_validations=1536
+[2026-10-30 09:28:21.643] [odom] [warning] No-IMU errors rot=0.286 +- 0.247 deg, trans=0.013 +- 0.006 m, vel=0.042 +- 0.019 m/s
+[2026-10-30 09:28:21.643] [odom] [warning] IMU errors rot=0.094 +- 0.061 deg, trans=0.014 +- 0.006 m, vel=0.028 +- 0.014 m/s
+[2026-10-30 09:28:21.643] [odom] [warning] IMU better ratios rot=0.89, trans=0.31, vel=0.73
+[2026-10-30 09:28:21.874] [glim] [info] playback speed: 6.199x
+[2026-10-30 09:28:22.220] [global] [warning] previous submap has only a small overlap with the current submap (0.23025009924573242)
+[2026-10-30 09:28:22.220] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:22.651] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:22.651] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:22.651] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:22.651] [odom] [warning] num_validations=1600
+[2026-10-30 09:28:22.651] [odom] [warning] No-IMU errors rot=0.284 +- 0.244 deg, trans=0.013 +- 0.006 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:22.651] [odom] [warning] IMU errors rot=0.094 +- 0.060 deg, trans=0.014 +- 0.006 m, vel=0.028 +- 0.014 m/s
+[2026-10-30 09:28:22.651] [odom] [warning] IMU better ratios rot=0.89, trans=0.31, vel=0.73
+[2026-10-30 09:28:23.743] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:23.743] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:23.743] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:23.743] [odom] [warning] num_validations=1664
+[2026-10-30 09:28:23.743] [odom] [warning] No-IMU errors rot=0.279 +- 0.241 deg, trans=0.013 +- 0.006 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:23.743] [odom] [warning] IMU errors rot=0.093 +- 0.060 deg, trans=0.014 +- 0.006 m, vel=0.028 +- 0.014 m/s
+[2026-10-30 09:28:23.743] [odom] [warning] IMU better ratios rot=0.89, trans=0.31, vel=0.73
+[2026-10-30 09:28:24.105] [global] [warning] previous submap has only a small overlap with the current submap (0.23376158382476833)
+[2026-10-30 09:28:24.106] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:24.831] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:24.831] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:24.831] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:24.831] [odom] [warning] num_validations=1728
+[2026-10-30 09:28:24.831] [odom] [warning] No-IMU errors rot=0.274 +- 0.238 deg, trans=0.013 +- 0.006 m, vel=0.043 +- 0.020 m/s
+[2026-10-30 09:28:24.831] [odom] [warning] IMU errors rot=0.093 +- 0.059 deg, trans=0.014 +- 0.007 m, vel=0.029 +- 0.014 m/s
+[2026-10-30 09:28:24.831] [odom] [warning] IMU better ratios rot=0.88, trans=0.31, vel=0.73
+[2026-10-30 09:28:25.299] [global] [warning] previous submap has only a small overlap with the current submap (0.2248876192076629)
+[2026-10-30 09:28:25.299] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:25.747] [global] [warning] previous submap has only a small overlap with the current submap (0.1856766008227868)
+[2026-10-30 09:28:25.747] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:25.942] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:25.942] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:25.942] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:25.942] [odom] [warning] num_validations=1792
+[2026-10-30 09:28:25.942] [odom] [warning] No-IMU errors rot=0.270 +- 0.235 deg, trans=0.013 +- 0.006 m, vel=0.043 +- 0.020 m/s
+[2026-10-30 09:28:25.942] [odom] [warning] IMU errors rot=0.093 +- 0.060 deg, trans=0.014 +- 0.007 m, vel=0.030 +- 0.015 m/s
+[2026-10-30 09:28:25.942] [odom] [warning] IMU better ratios rot=0.87, trans=0.30, vel=0.72
+[2026-10-30 09:28:26.239] [global] [warning] previous submap has only a small overlap with the current submap (0.18956109803036925)
+[2026-10-30 09:28:26.239] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:26.792] [global] [warning] previous submap has only a small overlap with the current submap (0.1601014622500746)
+[2026-10-30 09:28:26.793] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:26.878] [glim] [info] playback speed: 6.055x
+[2026-10-30 09:28:26.972] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:26.972] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:26.972] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:26.972] [odom] [warning] num_validations=1856
+[2026-10-30 09:28:26.972] [odom] [warning] No-IMU errors rot=0.264 +- 0.233 deg, trans=0.014 +- 0.006 m, vel=0.043 +- 0.020 m/s
+[2026-10-30 09:28:26.972] [odom] [warning] IMU errors rot=0.092 +- 0.060 deg, trans=0.015 +- 0.007 m, vel=0.030 +- 0.015 m/s
+[2026-10-30 09:28:26.972] [odom] [warning] IMU better ratios rot=0.87, trans=0.29, vel=0.70
+[2026-10-30 09:28:27.301] [global] [warning] previous submap has only a small overlap with the current submap (0.19703119837636288)
+[2026-10-30 09:28:27.301] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:28.061] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:28.061] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:28.061] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:28.061] [odom] [warning] num_validations=1920
+[2026-10-30 09:28:28.061] [odom] [warning] No-IMU errors rot=0.261 +- 0.231 deg, trans=0.014 +- 0.007 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:28.061] [odom] [warning] IMU errors rot=0.091 +- 0.059 deg, trans=0.015 +- 0.007 m, vel=0.031 +- 0.015 m/s
+[2026-10-30 09:28:28.061] [odom] [warning] IMU better ratios rot=0.87, trans=0.28, vel=0.69
+[2026-10-30 09:28:28.068] [global] [warning] previous submap has only a small overlap with the current submap (0.18102524538168102)
+[2026-10-30 09:28:28.068] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:28.864] [global] [warning] previous submap has only a small overlap with the current submap (0.19450534257668228)
+[2026-10-30 09:28:28.864] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:29.273] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:29.273] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:29.273] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:29.273] [odom] [warning] num_validations=1984
+[2026-10-30 09:28:29.273] [odom] [warning] No-IMU errors rot=0.259 +- 0.228 deg, trans=0.014 +- 0.007 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:29.273] [odom] [warning] IMU errors rot=0.091 +- 0.059 deg, trans=0.015 +- 0.007 m, vel=0.031 +- 0.015 m/s
+[2026-10-30 09:28:29.273] [odom] [warning] IMU better ratios rot=0.87, trans=0.28, vel=0.67
+[2026-10-30 09:28:29.662] [global] [warning] previous submap has only a small overlap with the current submap (0.22177323035273508)
+[2026-10-30 09:28:29.662] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:30.518] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:30.518] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:30.518] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:30.518] [odom] [warning] num_validations=2048
+[2026-10-30 09:28:30.518] [odom] [warning] No-IMU errors rot=0.259 +- 0.228 deg, trans=0.014 +- 0.007 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:30.518] [odom] [warning] IMU errors rot=0.091 +- 0.058 deg, trans=0.015 +- 0.007 m, vel=0.032 +- 0.016 m/s
+[2026-10-30 09:28:30.518] [odom] [warning] IMU better ratios rot=0.88, trans=0.27, vel=0.66
+[2026-10-30 09:28:30.556] [global] [warning] previous submap has only a small overlap with the current submap (0.20898744524323531)
+[2026-10-30 09:28:30.556] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:31.161] [global] [warning] previous submap has only a small overlap with the current submap (0.22213119550588098)
+[2026-10-30 09:28:31.161] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:31.700] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:31.700] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:31.700] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:31.700] [odom] [warning] num_validations=2112
+[2026-10-30 09:28:31.700] [odom] [warning] No-IMU errors rot=0.257 +- 0.226 deg, trans=0.015 +- 0.007 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:31.700] [odom] [warning] IMU errors rot=0.090 +- 0.058 deg, trans=0.016 +- 0.008 m, vel=0.033 +- 0.016 m/s
+[2026-10-30 09:28:31.700] [odom] [warning] IMU better ratios rot=0.88, trans=0.26, vel=0.64
+[2026-10-30 09:28:31.879] [glim] [info] playback speed: 5.440x
+[2026-10-30 09:28:31.993] [global] [warning] previous submap has only a small overlap with the current submap (0.20089151469053473)
+[2026-10-30 09:28:31.993] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:32.704] [global] [warning] previous submap has only a small overlap with the current submap (0.19050824638168967)
+[2026-10-30 09:28:32.704] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:32.911] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:32.911] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:32.911] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:32.911] [odom] [warning] num_validations=2176
+[2026-10-30 09:28:32.911] [odom] [warning] No-IMU errors rot=0.254 +- 0.224 deg, trans=0.015 +- 0.008 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:32.911] [odom] [warning] IMU errors rot=0.089 +- 0.058 deg, trans=0.016 +- 0.008 m, vel=0.033 +- 0.017 m/s
+[2026-10-30 09:28:32.911] [odom] [warning] IMU better ratios rot=0.88, trans=0.25, vel=0.62
+[2026-10-30 09:28:33.696] [global] [warning] previous submap has only a small overlap with the current submap (0.18172836391919447)
+[2026-10-30 09:28:33.696] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:34.044] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:34.044] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:34.044] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:34.044] [odom] [warning] num_validations=2240
+[2026-10-30 09:28:34.044] [odom] [warning] No-IMU errors rot=0.251 +- 0.222 deg, trans=0.016 +- 0.008 m, vel=0.042 +- 0.020 m/s
+[2026-10-30 09:28:34.044] [odom] [warning] IMU errors rot=0.089 +- 0.057 deg, trans=0.017 +- 0.009 m, vel=0.034 +- 0.018 m/s
+[2026-10-30 09:28:34.044] [odom] [warning] IMU better ratios rot=0.88, trans=0.24, vel=0.61
+[2026-10-30 09:28:34.588] [global] [warning] previous submap has only a small overlap with the current submap (0.1714957090314671)
+[2026-10-30 09:28:34.588] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:35.205] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:35.205] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:35.205] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:35.205] [odom] [warning] num_validations=2304
+[2026-10-30 09:28:35.205] [odom] [warning] No-IMU errors rot=0.248 +- 0.220 deg, trans=0.016 +- 0.008 m, vel=0.041 +- 0.020 m/s
+[2026-10-30 09:28:35.205] [odom] [warning] IMU errors rot=0.088 +- 0.057 deg, trans=0.017 +- 0.009 m, vel=0.035 +- 0.018 m/s
+[2026-10-30 09:28:35.205] [odom] [warning] IMU better ratios rot=0.88, trans=0.24, vel=0.59
+[2026-10-30 09:28:35.383] [global] [warning] previous submap has only a small overlap with the current submap (0.19089037354510693)
+[2026-10-30 09:28:35.383] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:36.174] [global] [warning] previous submap has only a small overlap with the current submap (0.18263676520557254)
+[2026-10-30 09:28:36.174] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:36.324] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:36.324] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:36.324] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:36.324] [odom] [warning] num_validations=2368
+[2026-10-30 09:28:36.324] [odom] [warning] No-IMU errors rot=0.246 +- 0.217 deg, trans=0.017 +- 0.009 m, vel=0.041 +- 0.020 m/s
+[2026-10-30 09:28:36.324] [odom] [warning] IMU errors rot=0.087 +- 0.057 deg, trans=0.018 +- 0.010 m, vel=0.036 +- 0.019 m/s
+[2026-10-30 09:28:36.324] [odom] [warning] IMU better ratios rot=0.88, trans=0.23, vel=0.58
+[2026-10-30 09:28:36.897] [glim] [info] playback speed: 5.521x
+[2026-10-30 09:28:37.069] [global] [warning] previous submap has only a small overlap with the current submap (0.19661158294379705)
+[2026-10-30 09:28:37.069] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:37.510] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:37.510] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:37.510] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:37.510] [odom] [warning] num_validations=2432
+[2026-10-30 09:28:37.510] [odom] [warning] No-IMU errors rot=0.247 +- 0.217 deg, trans=0.017 +- 0.009 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:37.510] [odom] [warning] IMU errors rot=0.088 +- 0.057 deg, trans=0.019 +- 0.010 m, vel=0.038 +- 0.020 m/s
+[2026-10-30 09:28:37.510] [odom] [warning] IMU better ratios rot=0.88, trans=0.23, vel=0.57
+[2026-10-30 09:28:37.947] [global] [warning] previous submap has only a small overlap with the current submap (0.18250811502765968)
+[2026-10-30 09:28:37.947] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:38.416] [global] [warning] previous submap has only a small overlap with the current submap (0.2495756827650054)
+[2026-10-30 09:28:38.416] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:38.584] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:38.584] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:38.584] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:38.584] [odom] [warning] num_validations=2496
+[2026-10-30 09:28:38.584] [odom] [warning] No-IMU errors rot=0.246 +- 0.215 deg, trans=0.018 +- 0.010 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:38.584] [odom] [warning] IMU errors rot=0.088 +- 0.058 deg, trans=0.019 +- 0.011 m, vel=0.039 +- 0.021 m/s
+[2026-10-30 09:28:38.584] [odom] [warning] IMU better ratios rot=0.88, trans=0.22, vel=0.56
+[2026-10-30 09:28:39.272] [global] [warning] previous submap has only a small overlap with the current submap (0.1803224325289526)
+[2026-10-30 09:28:39.272] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:39.582] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:39.582] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:39.582] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:39.582] [odom] [warning] num_validations=2560
+[2026-10-30 09:28:39.582] [odom] [warning] No-IMU errors rot=0.245 +- 0.214 deg, trans=0.018 +- 0.010 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:39.582] [odom] [warning] IMU errors rot=0.089 +- 0.059 deg, trans=0.020 +- 0.011 m, vel=0.040 +- 0.022 m/s
+[2026-10-30 09:28:39.582] [odom] [warning] IMU better ratios rot=0.88, trans=0.22, vel=0.55
+[2026-10-30 09:28:40.117] [global] [warning] previous submap has only a small overlap with the current submap (0.18047321476259146)
+[2026-10-30 09:28:40.117] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:40.656] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:40.656] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:40.656] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:40.656] [odom] [warning] num_validations=2624
+[2026-10-30 09:28:40.656] [odom] [warning] No-IMU errors rot=0.244 +- 0.212 deg, trans=0.019 +- 0.011 m, vel=0.043 +- 0.021 m/s
+[2026-10-30 09:28:40.656] [odom] [warning] IMU errors rot=0.091 +- 0.060 deg, trans=0.020 +- 0.012 m, vel=0.041 +- 0.023 m/s
+[2026-10-30 09:28:40.656] [odom] [warning] IMU better ratios rot=0.88, trans=0.21, vel=0.54
+[2026-10-30 09:28:40.963] [global] [warning] previous submap has only a small overlap with the current submap (0.1778030945315812)
+[2026-10-30 09:28:40.963] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:41.414] [global] [warning] previous submap has only a small overlap with the current submap (0.1863846484626962)
+[2026-10-30 09:28:41.414] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:41.679] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:41.679] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:41.679] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:41.679] [odom] [warning] num_validations=2688
+[2026-10-30 09:28:41.679] [odom] [warning] No-IMU errors rot=0.242 +- 0.210 deg, trans=0.019 +- 0.011 m, vel=0.043 +- 0.021 m/s
+[2026-10-30 09:28:41.679] [odom] [warning] IMU errors rot=0.092 +- 0.061 deg, trans=0.021 +- 0.012 m, vel=0.042 +- 0.025 m/s
+[2026-10-30 09:28:41.679] [odom] [warning] IMU better ratios rot=0.87, trans=0.21, vel=0.53
+[2026-10-30 09:28:41.909] [glim] [info] playback speed: 6.085x
+[2026-10-30 09:28:42.181] [global] [warning] previous submap has only a small overlap with the current submap (0.17739886652335352)
+[2026-10-30 09:28:42.181] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:42.571] [global] [warning] previous submap has only a small overlap with the current submap (0.2073143569869482)
+[2026-10-30 09:28:42.571] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:42.664] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:42.664] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:42.664] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:42.664] [odom] [warning] num_validations=2752
+[2026-10-30 09:28:42.664] [odom] [warning] No-IMU errors rot=0.240 +- 0.209 deg, trans=0.020 +- 0.011 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:28:42.664] [odom] [warning] IMU errors rot=0.093 +- 0.062 deg, trans=0.021 +- 0.013 m, vel=0.043 +- 0.025 m/s
+[2026-10-30 09:28:42.664] [odom] [warning] IMU better ratios rot=0.86, trans=0.20, vel=0.52
+[2026-10-30 09:28:43.362] [global] [warning] previous submap has only a small overlap with the current submap (0.22201540436456996)
+[2026-10-30 09:28:43.362] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:43.580] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:43.580] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:43.580] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:43.580] [odom] [warning] num_validations=2816
+[2026-10-30 09:28:43.580] [odom] [warning] No-IMU errors rot=0.238 +- 0.207 deg, trans=0.020 +- 0.012 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:28:43.580] [odom] [warning] IMU errors rot=0.094 +- 0.062 deg, trans=0.022 +- 0.013 m, vel=0.044 +- 0.026 m/s
+[2026-10-30 09:28:43.580] [odom] [warning] IMU better ratios rot=0.86, trans=0.20, vel=0.50
+[2026-10-30 09:28:43.948] [global] [warning] previous submap has only a small overlap with the current submap (0.24844514076817167)
+[2026-10-30 09:28:43.948] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:44.578] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:44.578] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:44.578] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:44.578] [odom] [warning] num_validations=2880
+[2026-10-30 09:28:44.578] [odom] [warning] No-IMU errors rot=0.234 +- 0.206 deg, trans=0.021 +- 0.012 m, vel=0.042 +- 0.022 m/s
+[2026-10-30 09:28:44.578] [odom] [warning] IMU errors rot=0.093 +- 0.062 deg, trans=0.022 +- 0.013 m, vel=0.045 +- 0.027 m/s
+[2026-10-30 09:28:44.578] [odom] [warning] IMU better ratios rot=0.86, trans=0.19, vel=0.49
+[2026-10-30 09:28:45.340] [global] [warning] previous submap has only a small overlap with the current submap (0.22902974267572684)
+[2026-10-30 09:28:45.340] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:45.673] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:45.673] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:45.673] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:45.673] [odom] [warning] num_validations=2944
+[2026-10-30 09:28:45.673] [odom] [warning] No-IMU errors rot=0.233 +- 0.205 deg, trans=0.021 +- 0.013 m, vel=0.042 +- 0.022 m/s
+[2026-10-30 09:28:45.673] [odom] [warning] IMU errors rot=0.094 +- 0.063 deg, trans=0.023 +- 0.014 m, vel=0.046 +- 0.028 m/s
+[2026-10-30 09:28:45.673] [odom] [warning] IMU better ratios rot=0.85, trans=0.19, vel=0.48
+[2026-10-30 09:28:46.333] [global] [warning] previous submap has only a small overlap with the current submap (0.22264048869553457)
+[2026-10-30 09:28:46.333] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:46.714] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:46.714] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:46.714] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:46.714] [odom] [warning] num_validations=3008
+[2026-10-30 09:28:46.714] [odom] [warning] No-IMU errors rot=0.232 +- 0.203 deg, trans=0.022 +- 0.013 m, vel=0.042 +- 0.022 m/s
+[2026-10-30 09:28:46.714] [odom] [warning] IMU errors rot=0.094 +- 0.063 deg, trans=0.024 +- 0.014 m, vel=0.047 +- 0.029 m/s
+[2026-10-30 09:28:46.714] [odom] [warning] IMU better ratios rot=0.85, trans=0.18, vel=0.47
+[2026-10-30 09:28:46.807] [global] [warning] previous submap has only a small overlap with the current submap (0.23004114187637245)
+[2026-10-30 09:28:46.807] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:46.924] [glim] [info] playback speed: 6.481x
+[2026-10-30 09:28:47.683] [global] [warning] previous submap has only a small overlap with the current submap (0.20516461928092972)
+[2026-10-30 09:28:47.683] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:47.764] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:47.764] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:47.764] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:47.764] [odom] [warning] num_validations=3072
+[2026-10-30 09:28:47.764] [odom] [warning] No-IMU errors rot=0.230 +- 0.202 deg, trans=0.022 +- 0.014 m, vel=0.042 +- 0.022 m/s
+[2026-10-30 09:28:47.764] [odom] [warning] IMU errors rot=0.093 +- 0.063 deg, trans=0.024 +- 0.015 m, vel=0.048 +- 0.030 m/s
+[2026-10-30 09:28:47.764] [odom] [warning] IMU better ratios rot=0.85, trans=0.18, vel=0.46
+[2026-10-30 09:28:48.660] [global] [warning] previous submap has only a small overlap with the current submap (0.1767547204696203)
+[2026-10-30 09:28:48.660] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:48.902] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:48.902] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:48.902] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:48.902] [odom] [warning] num_validations=3136
+[2026-10-30 09:28:48.902] [odom] [warning] No-IMU errors rot=0.242 +- 0.224 deg, trans=0.023 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:48.902] [odom] [warning] IMU errors rot=0.093 +- 0.063 deg, trans=0.025 +- 0.015 m, vel=0.049 +- 0.030 m/s
+[2026-10-30 09:28:48.902] [odom] [warning] IMU better ratios rot=0.85, trans=0.18, vel=0.46
+[2026-10-30 09:28:49.259] [global] [warning] previous submap has only a small overlap with the current submap (0.1747122824934208)
+[2026-10-30 09:28:49.259] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:49.862] [global] [warning] previous submap has only a small overlap with the current submap (0.22354522354522355)
+[2026-10-30 09:28:49.862] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:50.201] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:50.201] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:50.201] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:50.201] [odom] [warning] num_validations=3200
+[2026-10-30 09:28:50.201] [odom] [warning] No-IMU errors rot=0.255 +- 0.250 deg, trans=0.023 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:50.201] [odom] [warning] IMU errors rot=0.094 +- 0.063 deg, trans=0.025 +- 0.016 m, vel=0.050 +- 0.031 m/s
+[2026-10-30 09:28:50.201] [odom] [warning] IMU better ratios rot=0.86, trans=0.17, vel=0.45
+[2026-10-30 09:28:50.896] [global] [warning] previous submap has only a small overlap with the current submap (0.19952952530309429)
+[2026-10-30 09:28:50.896] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:51.379] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:51.379] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:51.379] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:51.379] [odom] [warning] num_validations=3264
+[2026-10-30 09:28:51.379] [odom] [warning] No-IMU errors rot=0.253 +- 0.248 deg, trans=0.024 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:51.379] [odom] [warning] IMU errors rot=0.093 +- 0.062 deg, trans=0.026 +- 0.016 m, vel=0.051 +- 0.031 m/s
+[2026-10-30 09:28:51.379] [odom] [warning] IMU better ratios rot=0.86, trans=0.17, vel=0.44
+[2026-10-30 09:28:51.933] [glim] [info] playback speed: 5.491x
+[2026-10-30 09:28:52.493] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:52.493] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:52.493] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:52.493] [odom] [warning] num_validations=3328
+[2026-10-30 09:28:52.493] [odom] [warning] No-IMU errors rot=0.252 +- 0.247 deg, trans=0.024 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:52.493] [odom] [warning] IMU errors rot=0.093 +- 0.062 deg, trans=0.026 +- 0.016 m, vel=0.052 +- 0.031 m/s
+[2026-10-30 09:28:52.493] [odom] [warning] IMU better ratios rot=0.86, trans=0.17, vel=0.43
+[2026-10-30 09:28:53.652] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:53.652] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:53.652] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:53.652] [odom] [warning] num_validations=3392
+[2026-10-30 09:28:53.652] [odom] [warning] No-IMU errors rot=0.252 +- 0.246 deg, trans=0.024 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:53.652] [odom] [warning] IMU errors rot=0.092 +- 0.062 deg, trans=0.026 +- 0.016 m, vel=0.053 +- 0.031 m/s
+[2026-10-30 09:28:53.652] [odom] [warning] IMU better ratios rot=0.86, trans=0.16, vel=0.42
+[2026-10-30 09:28:54.785] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:54.785] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:54.785] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:54.785] [odom] [warning] num_validations=3456
+[2026-10-30 09:28:54.785] [odom] [warning] No-IMU errors rot=0.266 +- 0.266 deg, trans=0.024 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:54.785] [odom] [warning] IMU errors rot=0.092 +- 0.062 deg, trans=0.027 +- 0.016 m, vel=0.053 +- 0.031 m/s
+[2026-10-30 09:28:54.785] [odom] [warning] IMU better ratios rot=0.86, trans=0.16, vel=0.42
+[2026-10-30 09:28:55.384] [global] [warning] previous submap has only a small overlap with the current submap (0.1998218306896637)
+[2026-10-30 09:28:55.384] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:55.753] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:55.753] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:55.753] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:55.753] [odom] [warning] num_validations=3520
+[2026-10-30 09:28:55.753] [odom] [warning] No-IMU errors rot=0.267 +- 0.267 deg, trans=0.025 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:55.753] [odom] [warning] IMU errors rot=0.093 +- 0.063 deg, trans=0.027 +- 0.016 m, vel=0.053 +- 0.031 m/s
+[2026-10-30 09:28:55.753] [odom] [warning] IMU better ratios rot=0.86, trans=0.16, vel=0.42
+[2026-10-30 09:28:56.260] [global] [warning] previous submap has only a small overlap with the current submap (0.2059617012272535)
+[2026-10-30 09:28:56.260] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:56.684] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:56.685] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:56.685] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:56.685] [odom] [warning] num_validations=3584
+[2026-10-30 09:28:56.685] [odom] [warning] No-IMU errors rot=0.267 +- 0.265 deg, trans=0.025 +- 0.014 m, vel=0.042 +- 0.021 m/s
+[2026-10-30 09:28:56.685] [odom] [warning] IMU errors rot=0.093 +- 0.064 deg, trans=0.027 +- 0.016 m, vel=0.054 +- 0.031 m/s
+[2026-10-30 09:28:56.685] [odom] [warning] IMU better ratios rot=0.86, trans=0.15, vel=0.41
+[2026-10-30 09:28:56.934] [glim] [info] playback speed: 6.078x
+[2026-10-30 09:28:57.206] [global] [warning] previous submap has only a small overlap with the current submap (0.15935916669025446)
+[2026-10-30 09:28:57.206] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:57.638] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:57.638] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:57.638] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:57.638] [odom] [warning] num_validations=3648
+[2026-10-30 09:28:57.638] [odom] [warning] No-IMU errors rot=0.266 +- 0.264 deg, trans=0.025 +- 0.014 m, vel=0.042 +- 0.022 m/s
+[2026-10-30 09:28:57.638] [odom] [warning] IMU errors rot=0.095 +- 0.066 deg, trans=0.027 +- 0.016 m, vel=0.054 +- 0.031 m/s
+[2026-10-30 09:28:57.638] [odom] [warning] IMU better ratios rot=0.86, trans=0.15, vel=0.41
+[2026-10-30 09:28:58.243] [global] [warning] previous submap has only a small overlap with the current submap (0.1666308848336145)
+[2026-10-30 09:28:58.243] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:58.551] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:58.551] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:58.551] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:58.551] [odom] [warning] num_validations=3712
+[2026-10-30 09:28:58.551] [odom] [warning] No-IMU errors rot=0.265 +- 0.262 deg, trans=0.025 +- 0.014 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:28:58.551] [odom] [warning] IMU errors rot=0.095 +- 0.066 deg, trans=0.027 +- 0.016 m, vel=0.054 +- 0.031 m/s
+[2026-10-30 09:28:58.551] [odom] [warning] IMU better ratios rot=0.86, trans=0.15, vel=0.41
+[2026-10-30 09:28:59.488] [global] [warning] previous submap has only a small overlap with the current submap (0.15571354256979367)
+[2026-10-30 09:28:59.488] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:28:59.558] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:28:59.558] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:28:59.558] [odom] [warning] IMU validation results:
+[2026-10-30 09:28:59.558] [odom] [warning] num_validations=3776
+[2026-10-30 09:28:59.558] [odom] [warning] No-IMU errors rot=0.263 +- 0.260 deg, trans=0.025 +- 0.014 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:28:59.558] [odom] [warning] IMU errors rot=0.095 +- 0.066 deg, trans=0.027 +- 0.016 m, vel=0.055 +- 0.031 m/s
+[2026-10-30 09:28:59.558] [odom] [warning] IMU better ratios rot=0.86, trans=0.15, vel=0.40
+[2026-10-30 09:29:00.574] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:00.574] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:00.574] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:00.574] [odom] [warning] num_validations=3840
+[2026-10-30 09:29:00.574] [odom] [warning] No-IMU errors rot=0.261 +- 0.258 deg, trans=0.025 +- 0.014 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:00.574] [odom] [warning] IMU errors rot=0.094 +- 0.065 deg, trans=0.028 +- 0.016 m, vel=0.055 +- 0.031 m/s
+[2026-10-30 09:29:00.574] [odom] [warning] IMU better ratios rot=0.86, trans=0.15, vel=0.40
+[2026-10-30 09:29:01.033] [global] [warning] previous submap has only a small overlap with the current submap (0.15313145216792842)
+[2026-10-30 09:29:01.033] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:01.639] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:01.639] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:01.639] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:01.639] [odom] [warning] num_validations=3904
+[2026-10-30 09:29:01.639] [odom] [warning] No-IMU errors rot=0.270 +- 0.271 deg, trans=0.026 +- 0.014 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:01.639] [odom] [warning] IMU errors rot=0.094 +- 0.065 deg, trans=0.028 +- 0.016 m, vel=0.056 +- 0.032 m/s
+[2026-10-30 09:29:01.639] [odom] [warning] IMU better ratios rot=0.86, trans=0.14, vel=0.39
+[2026-10-30 09:29:01.948] [glim] [info] playback speed: 6.423x
+[2026-10-30 09:29:02.093] [global] [warning] previous submap has only a small overlap with the current submap (0.18831187786437809)
+[2026-10-30 09:29:02.093] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:02.762] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:02.762] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:02.762] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:02.762] [odom] [warning] num_validations=3968
+[2026-10-30 09:29:02.762] [odom] [warning] No-IMU errors rot=0.277 +- 0.278 deg, trans=0.026 +- 0.015 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:02.762] [odom] [warning] IMU errors rot=0.094 +- 0.065 deg, trans=0.029 +- 0.016 m, vel=0.057 +- 0.032 m/s
+[2026-10-30 09:29:02.762] [odom] [warning] IMU better ratios rot=0.86, trans=0.14, vel=0.38
+[2026-10-30 09:29:02.858] [global] [warning] previous submap has only a small overlap with the current submap (0.17071855964638025)
+[2026-10-30 09:29:02.858] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:03.887] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:03.887] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:03.887] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:03.887] [odom] [warning] num_validations=4032
+[2026-10-30 09:29:03.887] [odom] [warning] No-IMU errors rot=0.277 +- 0.276 deg, trans=0.027 +- 0.015 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:03.887] [odom] [warning] IMU errors rot=0.094 +- 0.065 deg, trans=0.029 +- 0.017 m, vel=0.058 +- 0.033 m/s
+[2026-10-30 09:29:03.887] [odom] [warning] IMU better ratios rot=0.86, trans=0.14, vel=0.38
+[2026-10-30 09:29:03.960] [global] [warning] previous submap has only a small overlap with the current submap (0.1862422331447649)
+[2026-10-30 09:29:03.960] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:04.765] [global] [warning] previous submap has only a small overlap with the current submap (0.19752753977968177)
+[2026-10-30 09:29:04.765] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:04.921] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:04.921] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:04.921] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:04.921] [odom] [warning] num_validations=4096
+[2026-10-30 09:29:04.921] [odom] [warning] No-IMU errors rot=0.281 +- 0.278 deg, trans=0.027 +- 0.015 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:04.921] [odom] [warning] IMU errors rot=0.094 +- 0.064 deg, trans=0.030 +- 0.017 m, vel=0.058 +- 0.033 m/s
+[2026-10-30 09:29:04.921] [odom] [warning] IMU better ratios rot=0.87, trans=0.14, vel=0.37
+[2026-10-30 09:29:05.689] [global] [warning] previous submap has only a small overlap with the current submap (0.1824256358672223)
+[2026-10-30 09:29:05.689] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:05.796] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:05.796] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:05.796] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:05.796] [odom] [warning] num_validations=4160
+[2026-10-30 09:29:05.796] [odom] [warning] No-IMU errors rot=0.292 +- 0.291 deg, trans=0.027 +- 0.015 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:05.796] [odom] [warning] IMU errors rot=0.094 +- 0.064 deg, trans=0.030 +- 0.017 m, vel=0.059 +- 0.034 m/s
+[2026-10-30 09:29:05.796] [odom] [warning] IMU better ratios rot=0.87, trans=0.13, vel=0.37
+[2026-10-30 09:29:06.287] [global] [warning] previous submap has only a small overlap with the current submap (0.19863063063063063)
+[2026-10-30 09:29:06.287] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:06.775] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:06.775] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:06.775] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:06.775] [odom] [warning] num_validations=4224
+[2026-10-30 09:29:06.775] [odom] [warning] No-IMU errors rot=0.292 +- 0.289 deg, trans=0.028 +- 0.015 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:06.775] [odom] [warning] IMU errors rot=0.094 +- 0.064 deg, trans=0.030 +- 0.017 m, vel=0.060 +- 0.034 m/s
+[2026-10-30 09:29:06.775] [odom] [warning] IMU better ratios rot=0.87, trans=0.13, vel=0.36
+[2026-10-30 09:29:06.801] [global] [warning] previous submap has only a small overlap with the current submap (0.2188091631957592)
+[2026-10-30 09:29:06.801] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:06.958] [glim] [info] playback speed: 6.268x
+[2026-10-30 09:29:07.307] [global] [warning] previous submap has only a small overlap with the current submap (0.18833526839751982)
+[2026-10-30 09:29:07.307] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:07.825] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:07.825] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:07.825] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:07.825] [odom] [warning] num_validations=4288
+[2026-10-30 09:29:07.825] [odom] [warning] No-IMU errors rot=0.293 +- 0.288 deg, trans=0.028 +- 0.016 m, vel=0.043 +- 0.022 m/s
+[2026-10-30 09:29:07.825] [odom] [warning] IMU errors rot=0.094 +- 0.064 deg, trans=0.031 +- 0.017 m, vel=0.061 +- 0.034 m/s
+[2026-10-30 09:29:07.825] [odom] [warning] IMU better ratios rot=0.87, trans=0.13, vel=0.36
+[2026-10-30 09:29:08.016] [global] [warning] previous submap has only a small overlap with the current submap (0.2056559392708222)
+[2026-10-30 09:29:08.016] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:08.701] [global] [warning] previous submap has only a small overlap with the current submap (0.19706117497863423)
+[2026-10-30 09:29:08.701] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:08.794] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:08.794] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:08.794] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:08.794] [odom] [warning] num_validations=4352
+[2026-10-30 09:29:08.794] [odom] [warning] No-IMU errors rot=0.294 +- 0.287 deg, trans=0.028 +- 0.016 m, vel=0.044 +- 0.022 m/s
+[2026-10-30 09:29:08.794] [odom] [warning] IMU errors rot=0.097 +- 0.074 deg, trans=0.031 +- 0.018 m, vel=0.062 +- 0.035 m/s
+[2026-10-30 09:29:08.794] [odom] [warning] IMU better ratios rot=0.87, trans=0.13, vel=0.35
+[2026-10-30 09:29:09.077] [global] [warning] previous submap has only a small overlap with the current submap (0.19376270798132822)
+[2026-10-30 09:29:09.077] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:09.454] [global] [warning] previous submap has only a small overlap with the current submap (0.16874069346947457)
+[2026-10-30 09:29:09.454] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:09.650] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:09.650] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:09.650] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:09.650] [odom] [warning] num_validations=4416
+[2026-10-30 09:29:09.650] [odom] [warning] No-IMU errors rot=0.294 +- 0.286 deg, trans=0.029 +- 0.016 m, vel=0.044 +- 0.022 m/s
+[2026-10-30 09:29:09.650] [odom] [warning] IMU errors rot=0.099 +- 0.079 deg, trans=0.031 +- 0.018 m, vel=0.062 +- 0.036 m/s
+[2026-10-30 09:29:09.650] [odom] [warning] IMU better ratios rot=0.87, trans=0.13, vel=0.35
+[2026-10-30 09:29:09.937] [global] [warning] previous submap has only a small overlap with the current submap (0.1741208248922134)
+[2026-10-30 09:29:09.937] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:10.319] [global] [warning] previous submap has only a small overlap with the current submap (0.1852790494876826)
+[2026-10-30 09:29:10.319] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:10.435] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:10.435] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:10.435] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:10.435] [odom] [warning] num_validations=4480
+[2026-10-30 09:29:10.435] [odom] [warning] No-IMU errors rot=0.295 +- 0.285 deg, trans=0.029 +- 0.016 m, vel=0.044 +- 0.023 m/s
+[2026-10-30 09:29:10.435] [odom] [warning] IMU errors rot=0.100 +- 0.081 deg, trans=0.032 +- 0.018 m, vel=0.063 +- 0.036 m/s
+[2026-10-30 09:29:10.435] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.34
+[2026-10-30 09:29:10.682] [global] [warning] previous submap has only a small overlap with the current submap (0.17625690649897738)
+[2026-10-30 09:29:10.682] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:11.047] [global] [warning] previous submap has only a small overlap with the current submap (0.1582251268380772)
+[2026-10-30 09:29:11.047] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:11.272] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:11.272] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:11.272] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:11.272] [odom] [warning] num_validations=4544
+[2026-10-30 09:29:11.272] [odom] [warning] No-IMU errors rot=0.296 +- 0.286 deg, trans=0.029 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:11.272] [odom] [warning] IMU errors rot=0.104 +- 0.095 deg, trans=0.032 +- 0.018 m, vel=0.064 +- 0.037 m/s
+[2026-10-30 09:29:11.272] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.34
+[2026-10-30 09:29:11.529] [global] [warning] previous submap has only a small overlap with the current submap (0.13344447485630395)
+[2026-10-30 09:29:11.529] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:11.813] [global] [warning] previous submap has only a small overlap with the current submap (0.15480699290175323)
+[2026-10-30 09:29:11.813] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:11.959] [glim] [info] playback speed: 7.279x
+[2026-10-30 09:29:12.002] [global] [warning] previous submap has only a small overlap with the current submap (0.13663356697819315)
+[2026-10-30 09:29:12.002] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:12.058] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:12.058] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:12.058] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:12.058] [odom] [warning] num_validations=4608
+[2026-10-30 09:29:12.058] [odom] [warning] No-IMU errors rot=0.296 +- 0.285 deg, trans=0.030 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:12.058] [odom] [warning] IMU errors rot=0.104 +- 0.095 deg, trans=0.033 +- 0.019 m, vel=0.065 +- 0.037 m/s
+[2026-10-30 09:29:12.058] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.34
+[2026-10-30 09:29:12.588] [global] [warning] previous submap has only a small overlap with the current submap (0.14151762902401635)
+[2026-10-30 09:29:12.588] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:12.823] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:12.823] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:12.823] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:12.823] [odom] [warning] num_validations=4672
+[2026-10-30 09:29:12.823] [odom] [warning] No-IMU errors rot=0.295 +- 0.284 deg, trans=0.030 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:12.823] [odom] [warning] IMU errors rot=0.105 +- 0.096 deg, trans=0.033 +- 0.019 m, vel=0.065 +- 0.037 m/s
+[2026-10-30 09:29:12.823] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.33
+[2026-10-30 09:29:12.978] [global] [warning] previous submap has only a small overlap with the current submap (0.1374310752264671)
+[2026-10-30 09:29:12.978] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:13.368] [global] [warning] previous submap has only a small overlap with the current submap (0.18130511463844798)
+[2026-10-30 09:29:13.368] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:13.571] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:13.571] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:13.571] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:13.571] [odom] [warning] num_validations=4736
+[2026-10-30 09:29:13.571] [odom] [warning] No-IMU errors rot=0.293 +- 0.282 deg, trans=0.030 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:13.571] [odom] [warning] IMU errors rot=0.104 +- 0.095 deg, trans=0.033 +- 0.019 m, vel=0.066 +- 0.037 m/s
+[2026-10-30 09:29:13.571] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.33
+[2026-10-30 09:29:13.940] [global] [warning] previous submap has only a small overlap with the current submap (0.1978337427125566)
+[2026-10-30 09:29:13.940] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:14.404] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:14.404] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:14.404] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:14.404] [odom] [warning] num_validations=4800
+[2026-10-30 09:29:14.404] [odom] [warning] No-IMU errors rot=0.292 +- 0.281 deg, trans=0.030 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:14.404] [odom] [warning] IMU errors rot=0.104 +- 0.095 deg, trans=0.033 +- 0.019 m, vel=0.066 +- 0.037 m/s
+[2026-10-30 09:29:14.404] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.32
+[2026-10-30 09:29:14.529] [global] [warning] previous submap has only a small overlap with the current submap (0.19110023880249286)
+[2026-10-30 09:29:14.529] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:15.022] [global] [warning] previous submap has only a small overlap with the current submap (0.20019255069498768)
+[2026-10-30 09:29:15.022] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:15.240] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:15.240] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:15.240] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:15.240] [odom] [warning] num_validations=4864
+[2026-10-30 09:29:15.240] [odom] [warning] No-IMU errors rot=0.290 +- 0.280 deg, trans=0.031 +- 0.017 m, vel=0.045 +- 0.024 m/s
+[2026-10-30 09:29:15.240] [odom] [warning] IMU errors rot=0.103 +- 0.094 deg, trans=0.034 +- 0.019 m, vel=0.067 +- 0.037 m/s
+[2026-10-30 09:29:15.240] [odom] [warning] IMU better ratios rot=0.87, trans=0.12, vel=0.32
+[2026-10-30 09:29:15.512] [global] [warning] previous submap has only a small overlap with the current submap (0.17718132146679436)
+[2026-10-30 09:29:15.512] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:16.026] [global] [warning] previous submap has only a small overlap with the current submap (0.2118382613918694)
+[2026-10-30 09:29:16.026] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:16.048] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:16.048] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:16.048] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:16.048] [odom] [warning] num_validations=4928
+[2026-10-30 09:29:16.048] [odom] [warning] No-IMU errors rot=0.289 +- 0.278 deg, trans=0.031 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:16.048] [odom] [warning] IMU errors rot=0.103 +- 0.094 deg, trans=0.034 +- 0.019 m, vel=0.067 +- 0.037 m/s
+[2026-10-30 09:29:16.048] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.32
+[2026-10-30 09:29:16.538] [global] [warning] previous submap has only a small overlap with the current submap (0.1966412861804579)
+[2026-10-30 09:29:16.538] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:16.814] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:16.814] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:16.814] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:16.814] [odom] [warning] num_validations=4992
+[2026-10-30 09:29:16.814] [odom] [warning] No-IMU errors rot=0.287 +- 0.277 deg, trans=0.031 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:16.814] [odom] [warning] IMU errors rot=0.102 +- 0.094 deg, trans=0.034 +- 0.019 m, vel=0.067 +- 0.037 m/s
+[2026-10-30 09:29:16.814] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.31
+[2026-10-30 09:29:16.971] [glim] [info] playback speed: 8.081x
+[2026-10-30 09:29:17.258] [global] [warning] previous submap has only a small overlap with the current submap (0.19140294927358464)
+[2026-10-30 09:29:17.258] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:17.613] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:17.613] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:17.613] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:17.613] [odom] [warning] num_validations=5056
+[2026-10-30 09:29:17.613] [odom] [warning] No-IMU errors rot=0.287 +- 0.276 deg, trans=0.031 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:17.613] [odom] [warning] IMU errors rot=0.102 +- 0.093 deg, trans=0.034 +- 0.019 m, vel=0.068 +- 0.037 m/s
+[2026-10-30 09:29:17.613] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.31
+[2026-10-30 09:29:17.766] [global] [warning] previous submap has only a small overlap with the current submap (0.18973434374735892)
+[2026-10-30 09:29:17.766] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:18.177] [global] [warning] previous submap has only a small overlap with the current submap (0.20944069813566046)
+[2026-10-30 09:29:18.177] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:18.514] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:18.514] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:18.514] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:18.514] [odom] [warning] num_validations=5120
+[2026-10-30 09:29:18.514] [odom] [warning] No-IMU errors rot=0.286 +- 0.275 deg, trans=0.031 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:18.514] [odom] [warning] IMU errors rot=0.103 +- 0.093 deg, trans=0.035 +- 0.019 m, vel=0.068 +- 0.037 m/s
+[2026-10-30 09:29:18.514] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.31
+[2026-10-30 09:29:18.883] [global] [warning] previous submap has only a small overlap with the current submap (0.18437921727395412)
+[2026-10-30 09:29:18.883] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:19.440] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:19.440] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:19.440] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:19.440] [odom] [warning] num_validations=5184
+[2026-10-30 09:29:19.440] [odom] [warning] No-IMU errors rot=0.285 +- 0.274 deg, trans=0.032 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:19.440] [odom] [warning] IMU errors rot=0.103 +- 0.093 deg, trans=0.035 +- 0.019 m, vel=0.069 +- 0.037 m/s
+[2026-10-30 09:29:19.440] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.30
+[2026-10-30 09:29:19.487] [global] [warning] previous submap has only a small overlap with the current submap (0.15498920331855892)
+[2026-10-30 09:29:19.487] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:20.196] [global] [warning] previous submap has only a small overlap with the current submap (0.2154903001356212)
+[2026-10-30 09:29:20.196] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:20.384] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:20.384] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:20.384] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:20.384] [odom] [warning] num_validations=5248
+[2026-10-30 09:29:20.384] [odom] [warning] No-IMU errors rot=0.285 +- 0.272 deg, trans=0.032 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:20.384] [odom] [warning] IMU errors rot=0.103 +- 0.093 deg, trans=0.035 +- 0.019 m, vel=0.069 +- 0.038 m/s
+[2026-10-30 09:29:20.384] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.30
+[2026-10-30 09:29:20.897] [global] [warning] previous submap has only a small overlap with the current submap (0.19912534787300507)
+[2026-10-30 09:29:20.897] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:21.314] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:21.314] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:21.314] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:21.314] [odom] [warning] num_validations=5312
+[2026-10-30 09:29:21.314] [odom] [warning] No-IMU errors rot=0.292 +- 0.286 deg, trans=0.032 +- 0.017 m, vel=0.046 +- 0.024 m/s
+[2026-10-30 09:29:21.314] [odom] [warning] IMU errors rot=0.104 +- 0.094 deg, trans=0.035 +- 0.019 m, vel=0.070 +- 0.038 m/s
+[2026-10-30 09:29:21.314] [odom] [warning] IMU better ratios rot=0.87, trans=0.11, vel=0.30
+[2026-10-30 09:29:21.423] [global] [warning] previous submap has only a small overlap with the current submap (0.1933454951398154)
+[2026-10-30 09:29:21.423] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:21.971] [global] [warning] previous submap has only a small overlap with the current submap (0.13330997093442723)
+[2026-10-30 09:29:21.971] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:21.971] [glim] [info] playback speed: 7.120x
+[2026-10-30 09:29:22.169] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:22.169] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:22.169] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:22.169] [odom] [warning] num_validations=5376
+[2026-10-30 09:29:22.169] [odom] [warning] No-IMU errors rot=0.298 +- 0.293 deg, trans=0.032 +- 0.017 m, vel=0.047 +- 0.025 m/s
+[2026-10-30 09:29:22.169] [odom] [warning] IMU errors rot=0.105 +- 0.095 deg, trans=0.036 +- 0.019 m, vel=0.070 +- 0.038 m/s
+[2026-10-30 09:29:22.169] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.29
+[2026-10-30 09:29:22.416] [global] [warning] previous submap has only a small overlap with the current submap (0.16613457760314343)
+[2026-10-30 09:29:22.416] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:22.945] [global] [warning] previous submap has only a small overlap with the current submap (0.15758527044871315)
+[2026-10-30 09:29:22.945] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:23.014] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:23.014] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:23.014] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:23.014] [odom] [warning] num_validations=5440
+[2026-10-30 09:29:23.014] [odom] [warning] No-IMU errors rot=0.301 +- 0.294 deg, trans=0.033 +- 0.017 m, vel=0.047 +- 0.025 m/s
+[2026-10-30 09:29:23.014] [odom] [warning] IMU errors rot=0.106 +- 0.095 deg, trans=0.036 +- 0.019 m, vel=0.071 +- 0.038 m/s
+[2026-10-30 09:29:23.014] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.29
+[2026-10-30 09:29:23.373] [global] [warning] previous submap has only a small overlap with the current submap (0.17207102387697287)
+[2026-10-30 09:29:23.373] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:23.890] [global] [warning] previous submap has only a small overlap with the current submap (0.1788056237687886)
+[2026-10-30 09:29:23.890] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:23.922] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:23.922] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:23.922] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:23.922] [odom] [warning] num_validations=5504
+[2026-10-30 09:29:23.922] [odom] [warning] No-IMU errors rot=0.305 +- 0.299 deg, trans=0.033 +- 0.017 m, vel=0.047 +- 0.025 m/s
+[2026-10-30 09:29:23.922] [odom] [warning] IMU errors rot=0.106 +- 0.095 deg, trans=0.036 +- 0.019 m, vel=0.072 +- 0.039 m/s
+[2026-10-30 09:29:23.922] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.29
+[2026-10-30 09:29:24.338] [global] [warning] previous submap has only a small overlap with the current submap (0.15733668341708543)
+[2026-10-30 09:29:24.338] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:24.687] [global] [warning] previous submap has only a small overlap with the current submap (0.15203186259256954)
+[2026-10-30 09:29:24.687] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:24.896] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:24.896] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:24.896] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:24.896] [odom] [warning] num_validations=5568
+[2026-10-30 09:29:24.896] [odom] [warning] No-IMU errors rot=0.308 +- 0.300 deg, trans=0.033 +- 0.018 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:24.896] [odom] [warning] IMU errors rot=0.106 +- 0.095 deg, trans=0.037 +- 0.019 m, vel=0.072 +- 0.039 m/s
+[2026-10-30 09:29:24.896] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.28
+[2026-10-30 09:29:25.612] [global] [warning] previous submap has only a small overlap with the current submap (0.2365087742446233)
+[2026-10-30 09:29:25.612] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:25.871] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:25.871] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:25.871] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:25.871] [odom] [warning] num_validations=5632
+[2026-10-30 09:29:25.871] [odom] [warning] No-IMU errors rot=0.308 +- 0.300 deg, trans=0.034 +- 0.018 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:25.871] [odom] [warning] IMU errors rot=0.106 +- 0.095 deg, trans=0.037 +- 0.020 m, vel=0.073 +- 0.039 m/s
+[2026-10-30 09:29:25.871] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.28
+[2026-10-30 09:29:26.283] [global] [warning] previous submap has only a small overlap with the current submap (0.2145873867033645)
+[2026-10-30 09:29:26.283] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:26.870] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:26.870] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:26.870] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:26.870] [odom] [warning] num_validations=5696
+[2026-10-30 09:29:26.870] [odom] [warning] No-IMU errors rot=0.309 +- 0.302 deg, trans=0.034 +- 0.018 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:26.870] [odom] [warning] IMU errors rot=0.106 +- 0.094 deg, trans=0.038 +- 0.020 m, vel=0.074 +- 0.040 m/s
+[2026-10-30 09:29:26.870] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.28
+[2026-10-30 09:29:26.972] [glim] [info] playback speed: 6.839x
+[2026-10-30 09:29:27.742] [global] [warning] previous submap has only a small overlap with the current submap (0.18960783876079726)
+[2026-10-30 09:29:27.742] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:27.867] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:27.867] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:27.867] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:27.867] [odom] [warning] num_validations=5760
+[2026-10-30 09:29:27.867] [odom] [warning] No-IMU errors rot=0.317 +- 0.311 deg, trans=0.035 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:27.867] [odom] [warning] IMU errors rot=0.106 +- 0.095 deg, trans=0.038 +- 0.020 m, vel=0.075 +- 0.041 m/s
+[2026-10-30 09:29:27.867] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.27
+[2026-10-30 09:29:28.213] [global] [warning] previous submap has only a small overlap with the current submap (0.17887948909347268)
+[2026-10-30 09:29:28.213] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:28.667] [global] [warning] previous submap has only a small overlap with the current submap (0.13388384138575188)
+[2026-10-30 09:29:28.667] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:28.809] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:28.809] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:28.809] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:28.809] [odom] [warning] num_validations=5824
+[2026-10-30 09:29:28.809] [odom] [warning] No-IMU errors rot=0.323 +- 0.319 deg, trans=0.035 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:28.809] [odom] [warning] IMU errors rot=0.107 +- 0.095 deg, trans=0.038 +- 0.021 m, vel=0.076 +- 0.041 m/s
+[2026-10-30 09:29:28.809] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.27
+[2026-10-30 09:29:28.930] [global] [warning] previous submap has only a small overlap with the current submap (0.19516778523489933)
+[2026-10-30 09:29:28.930] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:29.306] [global] [warning] previous submap has only a small overlap with the current submap (0.13870454216543654)
+[2026-10-30 09:29:29.306] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:29.730] [global] [warning] previous submap has only a small overlap with the current submap (0.19884228506357943)
+[2026-10-30 09:29:29.730] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:29.800] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:29.800] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:29.800] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:29.800] [odom] [warning] num_validations=5888
+[2026-10-30 09:29:29.800] [odom] [warning] No-IMU errors rot=0.327 +- 0.321 deg, trans=0.035 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:29.800] [odom] [warning] IMU errors rot=0.108 +- 0.095 deg, trans=0.039 +- 0.021 m, vel=0.076 +- 0.041 m/s
+[2026-10-30 09:29:29.800] [odom] [warning] IMU better ratios rot=0.87, trans=0.10, vel=0.27
+[2026-10-30 09:29:30.023] [global] [warning] previous submap has only a small overlap with the current submap (0.20955415431919966)
+[2026-10-30 09:29:30.023] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:30.413] [global] [warning] previous submap has only a small overlap with the current submap (0.18223724646588813)
+[2026-10-30 09:29:30.413] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:30.706] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:30.706] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:30.706] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:30.706] [odom] [warning] num_validations=5952
+[2026-10-30 09:29:30.706] [odom] [warning] No-IMU errors rot=0.325 +- 0.320 deg, trans=0.035 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:30.706] [odom] [warning] IMU errors rot=0.109 +- 0.096 deg, trans=0.039 +- 0.021 m, vel=0.077 +- 0.041 m/s
+[2026-10-30 09:29:30.706] [odom] [warning] IMU better ratios rot=0.87, trans=0.09, vel=0.27
+[2026-10-30 09:29:30.859] [global] [warning] previous submap has only a small overlap with the current submap (0.2156535999576787)
+[2026-10-30 09:29:30.859] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:31.543] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:31.543] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:31.543] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:31.543] [odom] [warning] num_validations=6016
+[2026-10-30 09:29:31.543] [odom] [warning] No-IMU errors rot=0.323 +- 0.319 deg, trans=0.036 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:31.543] [odom] [warning] IMU errors rot=0.109 +- 0.095 deg, trans=0.039 +- 0.021 m, vel=0.077 +- 0.042 m/s
+[2026-10-30 09:29:31.543] [odom] [warning] IMU better ratios rot=0.87, trans=0.09, vel=0.26
+[2026-10-30 09:29:31.983] [glim] [info] playback speed: 6.886x
+[2026-10-30 09:29:32.392] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:32.392] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:32.392] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:32.392] [odom] [warning] num_validations=6080
+[2026-10-30 09:29:32.392] [odom] [warning] No-IMU errors rot=0.321 +- 0.318 deg, trans=0.036 +- 0.019 m, vel=0.046 +- 0.025 m/s
+[2026-10-30 09:29:32.392] [odom] [warning] IMU errors rot=0.109 +- 0.095 deg, trans=0.039 +- 0.021 m, vel=0.078 +- 0.042 m/s
+[2026-10-30 09:29:32.392] [odom] [warning] IMU better ratios rot=0.86, trans=0.09, vel=0.26
+[2026-10-30 09:29:33.211] [odom] [warning] IMU prediction is not good.
+[2026-10-30 09:29:33.211] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-10-30 09:29:33.211] [odom] [warning] IMU validation results:
+[2026-10-30 09:29:33.211] [odom] [warning] num_validations=6144
+[2026-10-30 09:29:33.211] [odom] [warning] No-IMU errors rot=0.319 +- 0.318 deg, trans=0.036 +- 0.019 m, vel=0.045 +- 0.025 m/s
+[2026-10-30 09:29:33.211] [odom] [warning] IMU errors rot=0.109 +- 0.095 deg, trans=0.040 +- 0.021 m, vel=0.078 +- 0.042 m/s
+[2026-10-30 09:29:33.211] [odom] [warning] IMU better ratios rot=0.86, trans=0.09, vel=0.26
+idle; sending SIGINT
+[INFO] [1793352584.070581946] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[2026-10-30 09:29:44.070] [glim] [info] waiting for odometry estimation
+[2026-10-30 09:29:44.071] [glim] [info] waiting for local mapping
+[2026-10-30 09:29:44.120] [glim] [info] waiting for global mapping
+[2026-10-30 09:29:44.421] [global] [warning] previous submap has only a small overlap with the current submap (0.22231906614785993)
+[2026-10-30 09:29:44.421] [global] [warning] create a between factor to prevent the submap from being isolated
+[2026-10-30 09:29:44.424] [global] [info] saving to /tmp/dump...
+[2026-10-30 09:29:44.425] [global] [info] serializing factor graph to /tmp/dump/graph.bin
+[2026-10-30 09:29:45.247] [global] [info] saving config
+[2026-10-30 09:29:45.247] [global] [info] saved
+{
+  "cmd": [
+    "bash",
+    "/ws/tools/slam_bench/env.sh",
+    "ros2",
+    "run",
+    "glim_ros",
+    "glim_rosbag",
+    "/results/bags/20261030_080720_prepared"
+  ],
+  "wall_s": 110.18,
+  "cpu_s": 300.77,
+  "max_rss_mb": 2225.3,
+  "exit_code": 0,
+  "interrupted": true
+}
